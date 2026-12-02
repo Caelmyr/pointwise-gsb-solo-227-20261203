@@ -10,7 +10,7 @@
 <body>
 <header class="mast">
   <a class="brand" href="/">LetterBench<span>Type specimen workbench</span></a>
-  <nav aria-label="Workbench"><button data-tab="studio">Originals</button><button data-tab="proof">Font proof</button><button data-tab="exchange">Exchange</button></nav>
+  <nav aria-label="Workbench"><button data-tab="studio">Originals</button><button data-tab="proof">Font proof</button><button data-tab="strip">Strip proof · 出片校样</button><button data-tab="exchange">Exchange</button></nav>
   <button id="new">New project</button>
 </header>
 <div role="status" id="notice" hidden></div>
@@ -39,6 +39,44 @@
   <header class="section-top"><div><p class="eyebrow">OpenType release archive</p><h1>Font proof</h1></div>
     <div class="controls"><label>Saved face<select id="face" aria-label="Saved face"></select></label><button id="compile" class="primary">Compile font</button></div></header>
   <div id="work-proof"></div>
+</section>
+<section id="strip" hidden>
+  <header class="section-top"><div><p class="eyebrow">Film-output ruler alignment · 出片校样</p><h1>Strip proof: whole-string advance to the paper ruler</h1></div>
+    <div class="controls"><label>Project<select id="strip-project" aria-label="Strip proof project"></select></label>
+      <label>Saved face<select id="strip-face" aria-label="Saved face for strip order"></select></label></div></header>
+  <div class="strip-grid">
+    <article class="surface">
+      <h2>Work-card ticket — real ruler readings and promised rows</h2>
+      <p class="brief">Measure from the fixed first point (original column 55) to the final actual advance. The new station reads the font's context positioning; the old station reads only one shared adjacent-pair table. Edit the JSON to bring a different same-kind ruler relation.</p>
+      <label>Ticket JSON<textarea id="strip-ticket" spellcheck="false" style="min-height:230px"></textarea></label>
+      <div class="controls" style="margin-top:10px">
+        <label>Old-station priority row<select id="strip-priority"><option value="R1">R1 · ABA (row 166 → col 340)</option><option value="R2">R2 · BAB (row 337 → col 370)</option></select></label>
+        <button id="strip-create" class="primary">Create order · read saved font</button>
+        <button id="strip-finalize">Solve plan · finalize release TTF</button>
+        <a id="strip-download" class="button" hidden>Download release TTF</a>
+        <a id="strip-png" class="button" target="_blank" rel="noopener">Proof card PNG</a>
+        <a id="strip-csv" class="button">Readback CSV</a>
+      </div>
+      <div id="strip-findings"></div>
+      <div id="strip-report"></div>
+    </article>
+    <aside class="surface">
+      <h2>Orders, returns and reopen</h2>
+      <label>Saved strip orders<select id="strip-order"></select></label>
+      <div class="controls" style="margin:8px 0"><button id="strip-reopen">Reopen order / latest readback</button></div>
+      <label>Retained readbacks for this order<select id="strip-check"></select></label>
+      <div class="controls" style="margin:8px 0"><button id="strip-view-check">Open selected readback</button></div>
+      <label>Returned TTFs attached to this face (existing Import returned font)<select id="strip-receipt"></select></label>
+      <div class="controls" style="margin:8px 0"><button id="strip-recheck-receipt" class="primary">Recheck returned TTF on both stations</button></div>
+      <form id="strip-import-form" class="strip-import">
+        <label>Independently delivered TTF — import through the returned-font flow and recheck<input type="file" id="strip-return-file" accept=".ttf" required></label>
+        <label>Return label<input id="strip-return-title" placeholder="e.g. Station readback TTF"></label>
+        <button class="primary" type="submit">Import returned font &amp; recheck order</button>
+      </form>
+      <img id="strip-image" alt="Strip ruler alignment proof card" hidden>
+      <p id="strip-meta" class="brief"></p>
+    </aside>
+  </div>
 </section>
 <section id="exchange" hidden>
   <header class="section-top"><div><p class="eyebrow">Local evidence bundles</p><h1>Verify a delivery</h1></div></header>

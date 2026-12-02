@@ -1,12 +1,13 @@
 """Local LetterBench browser application and stable ordinary source workflow."""
 
 from io import BytesIO
+import json
 import os
 from pathlib import Path
 
 from flask import Flask,Response,jsonify,request,send_file
 
-from . import bulk,calibration,demo,editions,exchange,family_report,fontio,markpage,mastersheet,optics,outlines,perimeter,proof_queue,proofs,receipt_page,restore,rulersheet,specimen,svgproof
+from . import bulk,calibration,demo,editions,exchange,family_report,fontio,markpage,mastersheet,optics,outlines,perimeter,proof_queue,proofs,receipt_page,restore,rulersheet,specimen,strip,svgproof
 from .imaging import MAX_FILE,frame_preview,patch_diagnostic,png
 from .store import Conflict,Missing,Workbench
 from .template import canonical
@@ -63,6 +64,7 @@ def create_app(path=None):
         markpage.install(conn)
         specimen.install(conn)
         proof_queue.install(conn)
+        strip.install(conn)
 
     @app.errorhandler(InputError)
     def error(exc):
@@ -512,6 +514,73 @@ def create_app(path=None):
     def keep_proof(project,key):
         stored=storage.keep_trial(project,key,body())
         return stored,201
+
+    # --- 出片校样 / strip ruler alignment proof (two station positioning models) ---
+    @app.get("/api/strip-teaching-ticket")
+    def strip_teaching_ticket():
+        return strip.teaching_ticket()
+
+    STRIP_ORDERS=PROJECT+"/strip-orders"
+    STRIP_ORDER=STRIP_ORDERS+"/<order>"
+
+    @app.get(STRIP_ORDERS)
+    def strip_order_list(project):
+        return strip.list_orders(storage,project)
+
+    @app.post(STRIP_ORDERS)
+    def strip_order_create(project):
+        doc=body()
+        if not doc.get("face"):
+            raise InputError("Choose a saved face to bind this strip proof order.")
+        return strip.create_order(storage,project,doc["face"],doc),201
+
+    @app.get(STRIP_ORDER)
+    def strip_order_open(project,order):
+        return strip.open_order(storage,project,order)
+
+    @app.get(STRIP_ORDER+"/latest")
+    def strip_order_latest(project,order):
+        return strip.open_check(storage,project,order)
+
+    @app.get(STRIP_ORDER+"/checks/<check>")
+    def strip_order_check_open(project,order,check):
+        return strip.open_check(storage,project,order,check)
+
+    @app.post(STRIP_ORDER+"/check")
+    def strip_order_check(project,order):
+        return strip.run_check(storage,project,order,body())
+
+    @app.post(STRIP_ORDER+"/check-upload")
+    def strip_order_upload_check(project,order):
+        label,raw=incoming("font",fontio.MAX_FONT)
+        return strip.run_upload_check(storage,project,order,label,raw,request.form.get("note","")),201
+
+    @app.post(STRIP_ORDER+"/finalize")
+    def strip_order_finalize(project,order):
+        return strip.finalize_release(storage,project,order,body()),201
+
+    @app.get(STRIP_ORDER+"/release.ttf")
+    def strip_order_release(project,order):
+        raw,sha=strip.release_file(storage,project,order)
+        return send(raw,"font/ttf","letterbench-strip-release.ttf")
+
+    @app.get(STRIP_ORDER+"/proof.png")
+    def strip_order_png(project,order):
+        found,raw=strip.latest_report(storage,project,order,request.args.get("check") or None)
+        return send(strip.proof_image(found["order"]["ticket"],found["report"],raw),"image/png")
+
+    @app.get(STRIP_ORDER+"/report.csv")
+    def strip_order_csv(project,order):
+        found,_=strip.latest_report(storage,project,order,request.args.get("check") or None)
+        return send(strip.check_csv(found["report"]),"text/csv","strip-station-readback.csv")
+
+    @app.post(PROJECT+"/strip-measure")
+    def strip_measure_swap(project):
+        """Ad-hoc swap of a same-kind real TTF and/or ruler ticket, without retaining an order."""
+        label,raw=incoming("font",fontio.MAX_FONT)
+        ticket_text=request.form.get("ticket")
+        ticket=strip.normalize_ticket(json.loads(ticket_text)) if ticket_text else strip.teaching_ticket()
+        return strip.measure(raw,ticket,font_label=label)
 
     @app.get(TRIAL)
     def reopen_proof(project,key):

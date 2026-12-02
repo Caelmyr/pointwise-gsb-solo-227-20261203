@@ -19,6 +19,23 @@ Open [LetterBench](http://127.0.0.1:20630/). Compose binds to the local loopback
 4. **Import returned font** attaches genuinely separate TTF bytes to the current saved face. Select the return in **Rendered file**, set a proof weight, and **Compare at this weight** or **Retain this trial**. **Reopen trial** shows the exact retained source binding. The normal comparison describes the selected sample points.
 5. **Download evidence ZIP** delivers the inputs, TTF and chosen proof/return. On **Exchange**, **Replay delivery** reconstructs original readings and re-renders the retained proof. Restoring a separate project also works through the local exchange API.
 
+## Strip output proof (出片校样, gsb_solo_227_2 teaching order)
+
+The **Strip proof** tab turns the saved two-pattern family (frame `U+E101` = A, stairs `U+E102` = B, both 1000-unit advances at `wght=100`) into a whole-string ruler check. The teaching ruler maps 100 original units to 1000 design units (×10): the common fixed first point is original column 55 (design x 550); row 1 (original row 166, string `ABA`) ends at column 340 (target advance 2850); row 2 (original row 337, string `BAB`) ends at column 370 (target advance 3150); tolerance is ±2 design units. Measurement runs from the true first pen origin to the final actual advance; ink bounding width is reference only.
+
+The two station models are computed from the selected binary:
+
+- **Old station (`old_pair`)** reads only the legacy shared adjacent-pair `kern` table: the same ordered pair always gets the same adjustment, with no word/row context. `ABA` and `BAB` contain the same pair multiset (`AB`+`BA`), so their old-station totals are forced equal; the two targets differ by 300 units and the ±2 windows cannot both be met. The finalized common release therefore commits **R1 `ABA` to the old station** with symmetric `frame|stairs=-75`, `stairs|frame=-75` (old total 2850, deviation 0); **R2 `BAB` measures 2850 on the old station (deviation −300) and needs one documented strip-level compensation**, not a font change.
+- **New station (`new_context`)** evaluates the font's GPOS context positioning (built-in interpreter; optional `uharfbuzz`/HarfBuzz oracle when installed). The release adds the same pair layer to GPOS plus one ChainContext rule adding +300 to the final B only in the `BAB` context: new totals are exactly **2850 (R1)** and **3150 (R2)**, both deviation 0, and the built-in engine matches HarfBuzz on all eight A/B strings.
+
+The release TTF adds only `kern` and `GPOS`; cmap, `fvar`/`gvar`, `hmtx` advances and instanced glyf coordinates are unchanged. Each order persists its ticket, plan, and every check (`retained` / `release` / `receipt` / `upload`) with the original ruler values and both stations' real numbers; missing ruler evidence (`ruler_evidence_missing`), missing specified characters (`required_glyph_missing`) and out-of-ruler rows (`row_out_of_ruler`) are separate findings. Recycling follows the existing **Import returned font** entry: import the independently delivered TTF on Font proof (or the strip tab's import form, which uses the same `/faces/<face>/returned` route), then **Recheck returned TTF on both stations** / reopen the order's receipt readback.
+
+Reproduce the complete order and write `deliverables/LetterBench-TeachingStrip-Release.ttf`, `strip-order-record.json`, `strip-proof-card.png`, `strip-readback.csv` and the Chinese `STRIP_PROOF_REPORT.md`:
+
+```sh
+python3 scripts/strip_order_run.py --data .data --out deliverables
+```
+
 ## Normal capabilities
 
 | Capability | Ordinary entry and output |
@@ -32,6 +49,7 @@ Open [LetterBench](http://127.0.0.1:20630/). Compose binds to the local loopback
 | Proof the actual binary | Font proof → Weight and Inspect actual weight. Chromium canvas view and independent FreeType/TrueType values. |
 | Print a set of weight samples | Font proof → Sampled proof sheet. Native images and metrics in chosen coordinates, optional PDF. |
 | Independently receive a new binary | Font proof → Import returned font; compare actual independently read shapes for the recorded coordinate. |
+| Whole-string strip ruler proof | **Strip proof · 出片校样** tab: bind a paper-ruler ticket (scale, fixed first column, per-row terminal columns and strings) to a saved face; read the **actual TTF** under the old station's single shared adjacent-pair `kern` table and the new station's current-font context GPOS positioning; solve one common release font (pair table + font-level context rules only — outlines, PUA codes and 1000-unit advances stay fixed); retain the order and every readback; reopen an Import-returned TTF on both methods. Routes: `/api/letters/<project>/strip-orders[...]`, `/api/strip-teaching-ticket`; `scripts/strip_order_run.py` reproduces the teaching order and writes `deliverables/`. |
 | Retain immutable proof and reopen | Font proof → Retain this trial, Reopen trial. Trial bound to its exact compiled face and return. |
 | Exchange and replay exact media | Download evidence ZIP / Exchange. Original file and coverage restoration, font integrity and real proof replay. |
 

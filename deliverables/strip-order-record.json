@@ -1,0 +1,1959 @@
+{
+  "generated_by": "scripts/strip_order_run.py",
+  "deliverables_dir": "/workspace/deliverables",
+  "project": "bc0b7371ece143e7a5108fcb54eed115",
+  "face": "2ce96b47c7084f5a95b77ec98615bbe7",
+  "order": {
+    "id": "7d59e6eb47d94e5d91184f806943d058",
+    "project": "bc0b7371ece143e7a5108fcb54eed115",
+    "face": "2ce96b47c7084f5a95b77ec98615bbe7",
+    "title": "教学纸尺工卡 · ABA / BAB 出片校样",
+    "ticket": {
+      "glyphs": [
+        {
+          "codepoint": 57601,
+          "label": "A",
+          "name": "frame"
+        },
+        {
+          "codepoint": 57602,
+          "label": "B",
+          "name": "stairs"
+        }
+      ],
+      "old_priority": "R1",
+      "order_ref": "gsb_solo_227_2",
+      "rows": [
+        {
+          "codes": [
+            57601,
+            57602,
+            57601
+          ],
+          "end_column": 340.0,
+          "id": "R1",
+          "label": "第一行 · ABA",
+          "native_row": 166,
+          "text": "ABA"
+        },
+        {
+          "codes": [
+            57602,
+            57601,
+            57602
+          ],
+          "end_column": 370.0,
+          "id": "R2",
+          "label": "第二行 · BAB",
+          "native_row": 337,
+          "text": "BAB"
+        }
+      ],
+      "ruler": {
+        "evidence": {
+          "readings": {
+            "first_column": 55,
+            "row_1_end_column": 340,
+            "row_1_native_row": 166,
+            "row_2_end_column": 370,
+            "row_2_native_row": 337
+          },
+          "source": "Order statement for gsb_solo_227_2 (teaching paper ruler)",
+          "witness": "教学纸尺每100原像对应1000设计单位；两行固定首点均在原列55；第一行原行166的终尺在原列340；第二行原行337的终尺在原列370。"
+        },
+        "first_column": 55.0,
+        "kind": "teaching-paper-ruler",
+        "scale": {
+          "design_per_original": 10.0,
+          "design_units": 1000.0,
+          "original_units": 100.0
+        }
+      },
+      "schema": "letterbench.strip-ticket.v1",
+      "title": "教学纸尺工卡 · ABA / BAB 出片校样",
+      "tolerance_design": 2.0,
+      "weight": 100
+    },
+    "ticket_sha": "2d1c39f6233517803c3f2396560df501821c2aaf1e5fc5dac9b0b9b73c687539",
+    "policy": "R1",
+    "plan": {
+      "context_rules": [
+        {
+          "delta_x_advance": 300,
+          "mark_index": 2,
+          "row_id": "R2",
+          "sequence": [
+            "stairs",
+            "frame",
+            "stairs"
+          ]
+        }
+      ],
+      "fea": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\nfeature kern {\n  pos frame stairs -75;\n  pos stairs frame -75;\n  pos stairs frame stairs' <0 0 300 0>;\n} kern;\n",
+      "pair_map": {
+        "frame|stairs": -75,
+        "stairs|frame": -75
+      },
+      "pair_projection": {
+        "R1": {
+          "old_deviation": 0.0,
+          "pair_total": -150,
+          "projected_total": 2850,
+          "target_advance": 2850.0
+        },
+        "R2": {
+          "old_deviation": -300.0,
+          "pair_total": -150,
+          "projected_total": 2850,
+          "target_advance": 3150.0
+        }
+      },
+      "pair_value_per_occurrence": -75,
+      "pairs": [
+        {
+          "adjustment": -75,
+          "left": "frame",
+          "right": "stairs"
+        },
+        {
+          "adjustment": -75,
+          "left": "stairs",
+          "right": "frame"
+        }
+      ],
+      "policy_row": "R1",
+      "rationale": "The old station applies one context-free shared pair table.  The committed policy row R1 is balanced to its ruler (pair adjustment -75 per pair occurrence).  Rows whose ordered-pair multiset coincides cannot be separated by that table; the new station closes each remaining residual with a font-level contextual positioning rule."
+    },
+    "plan_sha": "c39afb6b2d48283d91b80666cd1ab6ff94e6bec97adad53ef92e2906f5ec8265",
+    "release_font": "f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761",
+    "release_sha": "f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761",
+    "release_stamp": "2026-12-02T15:01:56+00:00",
+    "stamp": "2026-12-02T15:01:56+00:00",
+    "checks": [
+      {
+        "id": "270cc042a5a94105b4b5a777efeac2c5",
+        "kind": "retained",
+        "source_label": "Retained Original two-master family",
+        "receipt": null,
+        "font_sha": "19e6d1976806d036d16a243468597e23431ca2619e0711ccb8b79fb266dd76e6",
+        "report_sha": "f14d4be5bd50f40b712a3d0d5e536e37864124ffa2ef9891ca250e36600d45a3",
+        "stamp": "2026-12-02T15:01:56+00:00"
+      },
+      {
+        "id": "7d789882d31141678d961f2639b27400",
+        "kind": "release",
+        "source_label": "Finalized common release TTF (kern + GPOS context)",
+        "receipt": null,
+        "font_sha": "f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761",
+        "report_sha": "a9c9b864c534b98c181c9b9bf183da679db83d703fe5451530b8d04f7611611b",
+        "stamp": "2026-12-02T15:01:56+00:00"
+      },
+      {
+        "id": "5cad3ece613d4269a03c39c2aa70cbcd",
+        "kind": "upload",
+        "source_label": "Uploaded same-kind TTF: DejaVuSans.ttf",
+        "receipt": null,
+        "font_sha": "abdc775b21b1bc470d50c97e790d276f2054b7504e56e5bd3e64f48d68582322",
+        "report_sha": "5fa8f08f2c9f12b1417d0166041bc3c1409ce058efdb10f6e9a3ad77af2c9801",
+        "stamp": "2026-12-02T15:01:56+00:00"
+      },
+      {
+        "id": "d55139a1d3f24704b9f27d0bd5df062b",
+        "kind": "receipt",
+        "source_label": "Import returned: 回收读回 · 本次独立送达的实际发布 TTF (LetterBench-TeachingStrip-Release.ttf)",
+        "receipt": "2d74ea3817c541dab4f10d2b35351e48",
+        "font_sha": "f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761",
+        "report_sha": "7f961718322337aa07e97b1a587b31e24c03896fc8cdac6ee32fdef50cbfe1f4",
+        "stamp": "2026-12-02T15:01:56+00:00"
+      }
+    ]
+  },
+  "base_check": {
+    "findings": [
+      {
+        "code": "row_out_of_ruler",
+        "deviation_design": 150.0,
+        "measured_total": 3000,
+        "row_id": "R1",
+        "severity": "fail",
+        "station": "old_pair",
+        "target_advance": 2850.0
+      },
+      {
+        "code": "row_out_of_ruler",
+        "deviation_design": -150.0,
+        "measured_total": 3000,
+        "row_id": "R2",
+        "severity": "fail",
+        "station": "old_pair",
+        "target_advance": 3150.0
+      },
+      {
+        "code": "row_out_of_ruler",
+        "deviation_design": 150.0,
+        "measured_total": 3000,
+        "row_id": "R1",
+        "severity": "fail",
+        "station": "new_context",
+        "target_advance": 2850.0
+      },
+      {
+        "code": "row_out_of_ruler",
+        "deviation_design": -150.0,
+        "measured_total": 3000,
+        "row_id": "R2",
+        "severity": "fail",
+        "station": "new_context",
+        "target_advance": 3150.0
+      }
+    ],
+    "font": {
+      "axis": {
+        "default": 100.0,
+        "max": 1000.0,
+        "min": 100.0,
+        "tag": "wght"
+      },
+      "bytes": 1404,
+      "has_gpos": false,
+      "has_kern": false,
+      "kern_pair_count": 0,
+      "name": "LetterBench Teaching Shapes",
+      "sha256": "19e6d1976806d036d16a243468597e23431ca2619e0711ccb8b79fb266dd76e6",
+      "units_per_em": 1000
+    },
+    "font_label": "Retained face: Original two-master family",
+    "independent_shaping": {
+      "builtin_agrees_all_rows": true,
+      "engine": "uharfbuzz 0.57.0",
+      "harfbuzz_version": "15.0.0",
+      "rows": [
+        {
+          "advances": [
+            1000,
+            1000,
+            1000
+          ],
+          "harfbuzz_total_advance": 3000,
+          "row_id": "R1"
+        },
+        {
+          "advances": [
+            1000,
+            1000,
+            1000
+          ],
+          "harfbuzz_total_advance": 3000,
+          "row_id": "R2"
+        }
+      ]
+    },
+    "recommended_plan": {
+      "context_rules": [
+        {
+          "delta_x_advance": 300,
+          "mark_index": 2,
+          "row_id": "R2",
+          "sequence": [
+            "stairs",
+            "frame",
+            "stairs"
+          ]
+        }
+      ],
+      "pair_map": {
+        "frame|stairs": -75,
+        "stairs|frame": -75
+      },
+      "pair_projection": {
+        "R1": {
+          "old_deviation": 0.0,
+          "pair_total": -150,
+          "projected_total": 2850,
+          "target_advance": 2850.0
+        },
+        "R2": {
+          "old_deviation": -300.0,
+          "pair_total": -150,
+          "projected_total": 2850,
+          "target_advance": 3150.0
+        }
+      },
+      "pair_value_per_occurrence": -75,
+      "pairs": [
+        {
+          "adjustment": -75,
+          "left": "frame",
+          "right": "stairs"
+        },
+        {
+          "adjustment": -75,
+          "left": "stairs",
+          "right": "frame"
+        }
+      ],
+      "policy_row": "R1",
+      "rationale": "The old station applies one context-free shared pair table.  The committed policy row R1 is balanced to its ruler (pair adjustment -75 per pair occurrence).  Rows whose ordered-pair multiset coincides cannot be separated by that table; the new station closes each remaining residual with a font-level contextual positioning rule."
+    },
+    "ruler": {
+      "factor": 10.0,
+      "first_column": 55.0,
+      "rows": [
+        {
+          "end_column": 340.0,
+          "required_advance": 2850.0,
+          "row_id": "R1",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3400.0
+        },
+        {
+          "end_column": 370.0,
+          "required_advance": 3150.0,
+          "row_id": "R2",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3700.0
+        }
+      ],
+      "start_design_x": 550.0
+    },
+    "schema": "letterbench.strip-measure.v1",
+    "stations": {
+      "new_context": {
+        "gpos_present": false,
+        "method": "New station: current font GPOS context positioning (pair + contextual rules); builtin interpreter plus optional HarfBuzz readback.",
+        "pair_table": {
+          "formats": [],
+          "pair_count": 0,
+          "pairs": [
+            {
+              "adjustment": 0,
+              "left": "frame",
+              "present_in_table": false,
+              "right": "stairs"
+            },
+            {
+              "adjustment": 0,
+              "left": "stairs",
+              "present_in_table": false,
+              "right": "frame"
+            }
+          ],
+          "present": false,
+          "relevant_pair_count": 2,
+          "source": "none",
+          "subtables": 0
+        },
+        "rows": [
+          {
+            "actual_end_design_x": 3550.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": 150.0,
+            "glyphs": [
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 1000
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 2000
+              }
+            ],
+            "harfbuzz_agrees": true,
+            "harfbuzz_total_advance": 3000,
+            "ink_outer_width_reference": 2596,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [],
+            "native_row": 166,
+            "pair_adjustment_total": 0,
+            "positioning_delta_total": 0,
+            "row_id": "R1",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3400.0,
+            "text": "ABA",
+            "tolerance_design": 2.0,
+            "total_advance": 3000,
+            "trace": [],
+            "within_tolerance": false
+          },
+          {
+            "actual_end_design_x": 3550.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": -150.0,
+            "glyphs": [
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 1000
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 2000
+              }
+            ],
+            "harfbuzz_agrees": true,
+            "harfbuzz_total_advance": 3000,
+            "ink_outer_width_reference": 2576,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [],
+            "native_row": 337,
+            "pair_adjustment_total": 0,
+            "positioning_delta_total": 0,
+            "row_id": "R2",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3700.0,
+            "text": "BAB",
+            "tolerance_design": 2.0,
+            "total_advance": 3000,
+            "trace": [],
+            "within_tolerance": false
+          }
+        ]
+      },
+      "old_pair": {
+        "gpos_present": false,
+        "method": "Old film station: one shared adjacent-pair kern table; same pair => same adjustment, no word/row context.",
+        "pair_table": {
+          "formats": [],
+          "pair_count": 0,
+          "pairs": [
+            {
+              "adjustment": 0,
+              "left": "frame",
+              "present_in_table": false,
+              "right": "stairs"
+            },
+            {
+              "adjustment": 0,
+              "left": "stairs",
+              "present_in_table": false,
+              "right": "frame"
+            }
+          ],
+          "present": false,
+          "relevant_pair_count": 2,
+          "source": "none",
+          "subtables": 0
+        },
+        "rows": [
+          {
+            "actual_end_design_x": 3550.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": 150.0,
+            "glyphs": [
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 1000
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 2000
+              }
+            ],
+            "ink_outer_width_reference": 2596,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [],
+            "native_row": 166,
+            "pair_adjustment_total": 0,
+            "positioning_delta_total": 0,
+            "row_id": "R1",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3400.0,
+            "text": "ABA",
+            "tolerance_design": 2.0,
+            "total_advance": 3000,
+            "trace": [],
+            "within_tolerance": false
+          },
+          {
+            "actual_end_design_x": 3550.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": -150.0,
+            "glyphs": [
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 1000
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 2000
+              }
+            ],
+            "ink_outer_width_reference": 2576,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [],
+            "native_row": 337,
+            "pair_adjustment_total": 0,
+            "positioning_delta_total": 0,
+            "row_id": "R2",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3700.0,
+            "text": "BAB",
+            "tolerance_design": 2.0,
+            "total_advance": 3000,
+            "trace": [],
+            "within_tolerance": false
+          }
+        ]
+      }
+    },
+    "ticket": {
+      "glyphs": [
+        {
+          "codepoint": 57601,
+          "label": "A",
+          "name": "frame"
+        },
+        {
+          "codepoint": 57602,
+          "label": "B",
+          "name": "stairs"
+        }
+      ],
+      "old_priority": "R1",
+      "order_ref": "gsb_solo_227_2",
+      "rows": [
+        {
+          "codes": [
+            57601,
+            57602,
+            57601
+          ],
+          "end_column": 340.0,
+          "id": "R1",
+          "label": "第一行 · ABA",
+          "native_row": 166,
+          "text": "ABA"
+        },
+        {
+          "codes": [
+            57602,
+            57601,
+            57602
+          ],
+          "end_column": 370.0,
+          "id": "R2",
+          "label": "第二行 · BAB",
+          "native_row": 337,
+          "text": "BAB"
+        }
+      ],
+      "ruler": {
+        "evidence": {
+          "readings": {
+            "first_column": 55,
+            "row_1_end_column": 340,
+            "row_1_native_row": 166,
+            "row_2_end_column": 370,
+            "row_2_native_row": 337
+          },
+          "source": "Order statement for gsb_solo_227_2 (teaching paper ruler)",
+          "witness": "教学纸尺每100原像对应1000设计单位；两行固定首点均在原列55；第一行原行166的终尺在原列340；第二行原行337的终尺在原列370。"
+        },
+        "first_column": 55.0,
+        "kind": "teaching-paper-ruler",
+        "scale": {
+          "design_per_original": 10.0,
+          "design_units": 1000.0,
+          "original_units": 100.0
+        }
+      },
+      "schema": "letterbench.strip-ticket.v1",
+      "title": "教学纸尺工卡 · ABA / BAB 出片校样",
+      "tolerance_design": 2.0,
+      "weight": 100
+    },
+    "ticket_sha256": "2d1c39f6233517803c3f2396560df501821c2aaf1e5fc5dac9b0b9b73c687539",
+    "tolerance_design": 2.0,
+    "verdict": {
+      "findings_codes": [
+        "row_out_of_ruler"
+      ],
+      "glyphs_complete": true,
+      "new_all_rows_within_tolerance": false,
+      "old_failing_rows": [
+        "R1",
+        "R2"
+      ],
+      "old_passing_rows": [],
+      "ruler_evidence_complete": true
+    },
+    "weight": 100
+  },
+  "release_check": {
+    "findings": [
+      {
+        "code": "row_out_of_ruler",
+        "deviation_design": -300.0,
+        "measured_total": 2850,
+        "row_id": "R2",
+        "severity": "fail",
+        "station": "old_pair",
+        "target_advance": 3150.0
+      }
+    ],
+    "font": {
+      "axis": {
+        "default": 100.0,
+        "max": 1000.0,
+        "min": 100.0,
+        "tag": "wght"
+      },
+      "bytes": 1628,
+      "has_gpos": true,
+      "has_kern": true,
+      "kern_pair_count": 2,
+      "name": "LetterBench Teaching Shapes",
+      "sha256": "f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761",
+      "units_per_em": 1000
+    },
+    "font_label": "finalized release TTF",
+    "independent_shaping": {
+      "builtin_agrees_all_rows": true,
+      "engine": "uharfbuzz 0.57.0",
+      "harfbuzz_version": "15.0.0",
+      "rows": [
+        {
+          "advances": [
+            925,
+            925,
+            1000
+          ],
+          "harfbuzz_total_advance": 2850,
+          "row_id": "R1"
+        },
+        {
+          "advances": [
+            925,
+            925,
+            1300
+          ],
+          "harfbuzz_total_advance": 3150,
+          "row_id": "R2"
+        }
+      ]
+    },
+    "plan": {
+      "context_rules": [
+        {
+          "delta_x_advance": 300,
+          "mark_index": 2,
+          "row_id": "R2",
+          "sequence": [
+            "stairs",
+            "frame",
+            "stairs"
+          ]
+        }
+      ],
+      "pair_map": {
+        "frame|stairs": -75,
+        "stairs|frame": -75
+      },
+      "pair_projection": {
+        "R1": {
+          "old_deviation": 0.0,
+          "pair_total": -150,
+          "projected_total": 2850,
+          "target_advance": 2850.0
+        },
+        "R2": {
+          "old_deviation": -300.0,
+          "pair_total": -150,
+          "projected_total": 2850,
+          "target_advance": 3150.0
+        }
+      },
+      "pair_value_per_occurrence": -75,
+      "pairs": [
+        {
+          "adjustment": -75,
+          "left": "frame",
+          "right": "stairs"
+        },
+        {
+          "adjustment": -75,
+          "left": "stairs",
+          "right": "frame"
+        }
+      ],
+      "policy_row": "R1",
+      "rationale": "The old station applies one context-free shared pair table.  The committed policy row R1 is balanced to its ruler (pair adjustment -75 per pair occurrence).  Rows whose ordered-pair multiset coincides cannot be separated by that table; the new station closes each remaining residual with a font-level contextual positioning rule."
+    },
+    "ruler": {
+      "factor": 10.0,
+      "first_column": 55.0,
+      "rows": [
+        {
+          "end_column": 340.0,
+          "required_advance": 2850.0,
+          "row_id": "R1",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3400.0
+        },
+        {
+          "end_column": 370.0,
+          "required_advance": 3150.0,
+          "row_id": "R2",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3700.0
+        }
+      ],
+      "start_design_x": 550.0
+    },
+    "schema": "letterbench.strip-measure.v1",
+    "stations": {
+      "new_context": {
+        "gpos_present": true,
+        "method": "New station: current font GPOS context positioning (pair + contextual rules); builtin interpreter plus optional HarfBuzz readback.",
+        "pair_table": {
+          "formats": [
+            0
+          ],
+          "pair_count": 2,
+          "pairs": [
+            {
+              "adjustment": -75,
+              "left": "frame",
+              "present_in_table": true,
+              "right": "stairs"
+            },
+            {
+              "adjustment": -75,
+              "left": "stairs",
+              "present_in_table": true,
+              "right": "frame"
+            }
+          ],
+          "present": true,
+          "relevant_pair_count": 2,
+          "source": "kern",
+          "subtables": 1
+        },
+        "rows": [
+          {
+            "actual_end_design_x": 3400.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": 0.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 1850
+              }
+            ],
+            "harfbuzz_agrees": true,
+            "harfbuzz_total_advance": 2850,
+            "ink_outer_width_reference": 2446,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [],
+            "native_row": 166,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": -150,
+            "row_id": "R1",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3400.0,
+            "text": "ABA",
+            "tolerance_design": 2.0,
+            "total_advance": 2850,
+            "trace": [
+              {
+                "at": 0,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair frame|stairs"
+              },
+              {
+                "at": 1,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair stairs|frame"
+              }
+            ],
+            "within_tolerance": true
+          },
+          {
+            "actual_end_design_x": 3700.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "context_adjustment_total": 300,
+            "deviation_design": 0.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1300,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 1850
+              }
+            ],
+            "harfbuzz_agrees": true,
+            "harfbuzz_total_advance": 3150,
+            "ink_outer_width_reference": 2426,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [],
+            "native_row": 337,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": 150,
+            "row_id": "R2",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3700.0,
+            "text": "BAB",
+            "tolerance_design": 2.0,
+            "total_advance": 3150,
+            "trace": [
+              {
+                "at": 0,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair stairs|frame"
+              },
+              {
+                "at": 1,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair frame|stairs"
+              },
+              {
+                "anchor": 2,
+                "at": 2,
+                "kind": "context-chain3",
+                "lookup": 2,
+                "where": "GPOS lookup 1 (type 8)"
+              },
+              {
+                "at": 2,
+                "kind": "XAdvance",
+                "value": 300,
+                "where": "GPOS lookup 1 (type 8)->SP2"
+              }
+            ],
+            "within_tolerance": true
+          }
+        ]
+      },
+      "old_pair": {
+        "gpos_present": true,
+        "method": "Old film station: one shared adjacent-pair kern table; same pair => same adjustment, no word/row context.",
+        "pair_table": {
+          "formats": [
+            0
+          ],
+          "pair_count": 2,
+          "pairs": [
+            {
+              "adjustment": -75,
+              "left": "frame",
+              "present_in_table": true,
+              "right": "stairs"
+            },
+            {
+              "adjustment": -75,
+              "left": "stairs",
+              "present_in_table": true,
+              "right": "frame"
+            }
+          ],
+          "present": true,
+          "relevant_pair_count": 2,
+          "source": "kern",
+          "subtables": 1
+        },
+        "rows": [
+          {
+            "actual_end_design_x": 3400.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": 0.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 1850
+              }
+            ],
+            "ink_outer_width_reference": 2446,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [],
+            "native_row": 166,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": -150,
+            "row_id": "R1",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3400.0,
+            "text": "ABA",
+            "tolerance_design": 2.0,
+            "total_advance": 2850,
+            "trace": [
+              {
+                "adjustment": -75,
+                "at": 0,
+                "left": "frame",
+                "right": "stairs"
+              },
+              {
+                "adjustment": -75,
+                "at": 1,
+                "left": "stairs",
+                "right": "frame"
+              }
+            ],
+            "within_tolerance": true
+          },
+          {
+            "actual_end_design_x": 3400.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": -300.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 1850
+              }
+            ],
+            "ink_outer_width_reference": 2426,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [],
+            "native_row": 337,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": -150,
+            "row_id": "R2",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3700.0,
+            "text": "BAB",
+            "tolerance_design": 2.0,
+            "total_advance": 2850,
+            "trace": [
+              {
+                "adjustment": -75,
+                "at": 0,
+                "left": "stairs",
+                "right": "frame"
+              },
+              {
+                "adjustment": -75,
+                "at": 1,
+                "left": "frame",
+                "right": "stairs"
+              }
+            ],
+            "within_tolerance": false
+          }
+        ]
+      }
+    },
+    "ticket": {
+      "glyphs": [
+        {
+          "codepoint": 57601,
+          "label": "A",
+          "name": "frame"
+        },
+        {
+          "codepoint": 57602,
+          "label": "B",
+          "name": "stairs"
+        }
+      ],
+      "old_priority": "R1",
+      "order_ref": "gsb_solo_227_2",
+      "rows": [
+        {
+          "codes": [
+            57601,
+            57602,
+            57601
+          ],
+          "end_column": 340.0,
+          "id": "R1",
+          "label": "第一行 · ABA",
+          "native_row": 166,
+          "text": "ABA"
+        },
+        {
+          "codes": [
+            57602,
+            57601,
+            57602
+          ],
+          "end_column": 370.0,
+          "id": "R2",
+          "label": "第二行 · BAB",
+          "native_row": 337,
+          "text": "BAB"
+        }
+      ],
+      "ruler": {
+        "evidence": {
+          "readings": {
+            "first_column": 55,
+            "row_1_end_column": 340,
+            "row_1_native_row": 166,
+            "row_2_end_column": 370,
+            "row_2_native_row": 337
+          },
+          "source": "Order statement for gsb_solo_227_2 (teaching paper ruler)",
+          "witness": "教学纸尺每100原像对应1000设计单位；两行固定首点均在原列55；第一行原行166的终尺在原列340；第二行原行337的终尺在原列370。"
+        },
+        "first_column": 55.0,
+        "kind": "teaching-paper-ruler",
+        "scale": {
+          "design_per_original": 10.0,
+          "design_units": 1000.0,
+          "original_units": 100.0
+        }
+      },
+      "schema": "letterbench.strip-ticket.v1",
+      "title": "教学纸尺工卡 · ABA / BAB 出片校样",
+      "tolerance_design": 2.0,
+      "weight": 100
+    },
+    "ticket_sha256": "2d1c39f6233517803c3f2396560df501821c2aaf1e5fc5dac9b0b9b73c687539",
+    "tolerance_design": 2.0,
+    "verdict": {
+      "findings_codes": [
+        "row_out_of_ruler"
+      ],
+      "glyphs_complete": true,
+      "new_all_rows_within_tolerance": true,
+      "old_failing_rows": [
+        "R2"
+      ],
+      "old_passing_rows": [
+        "R1"
+      ],
+      "ruler_evidence_complete": true
+    },
+    "weight": 100
+  },
+  "receipt_check": {
+    "findings": [
+      {
+        "code": "row_out_of_ruler",
+        "deviation_design": -300.0,
+        "measured_total": 2850,
+        "row_id": "R2",
+        "severity": "fail",
+        "station": "old_pair",
+        "target_advance": 3150.0
+      }
+    ],
+    "font": {
+      "axis": {
+        "default": 100.0,
+        "max": 1000.0,
+        "min": 100.0,
+        "tag": "wght"
+      },
+      "bytes": 1628,
+      "has_gpos": true,
+      "has_kern": true,
+      "kern_pair_count": 2,
+      "name": "LetterBench Teaching Shapes",
+      "sha256": "f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761",
+      "units_per_em": 1000
+    },
+    "font_label": "Import returned: 回收读回 · 本次独立送达的实际发布 TTF (LetterBench-TeachingStrip-Release.ttf)",
+    "independent_shaping": {
+      "builtin_agrees_all_rows": true,
+      "engine": "uharfbuzz 0.57.0",
+      "harfbuzz_version": "15.0.0",
+      "rows": [
+        {
+          "advances": [
+            925,
+            925,
+            1000
+          ],
+          "harfbuzz_total_advance": 2850,
+          "row_id": "R1"
+        },
+        {
+          "advances": [
+            925,
+            925,
+            1300
+          ],
+          "harfbuzz_total_advance": 3150,
+          "row_id": "R2"
+        }
+      ]
+    },
+    "ruler": {
+      "factor": 10.0,
+      "first_column": 55.0,
+      "rows": [
+        {
+          "end_column": 340.0,
+          "required_advance": 2850.0,
+          "row_id": "R1",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3400.0
+        },
+        {
+          "end_column": 370.0,
+          "required_advance": 3150.0,
+          "row_id": "R2",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3700.0
+        }
+      ],
+      "start_design_x": 550.0
+    },
+    "schema": "letterbench.strip-measure.v1",
+    "stations": {
+      "new_context": {
+        "gpos_present": true,
+        "method": "New station: current font GPOS context positioning (pair + contextual rules); builtin interpreter plus optional HarfBuzz readback.",
+        "pair_table": {
+          "formats": [
+            0
+          ],
+          "pair_count": 2,
+          "pairs": [
+            {
+              "adjustment": -75,
+              "left": "frame",
+              "present_in_table": true,
+              "right": "stairs"
+            },
+            {
+              "adjustment": -75,
+              "left": "stairs",
+              "present_in_table": true,
+              "right": "frame"
+            }
+          ],
+          "present": true,
+          "relevant_pair_count": 2,
+          "source": "kern",
+          "subtables": 1
+        },
+        "rows": [
+          {
+            "actual_end_design_x": 3400.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": 0.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 1850
+              }
+            ],
+            "harfbuzz_agrees": true,
+            "harfbuzz_total_advance": 2850,
+            "ink_outer_width_reference": 2446,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [],
+            "native_row": 166,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": -150,
+            "row_id": "R1",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3400.0,
+            "text": "ABA",
+            "tolerance_design": 2.0,
+            "total_advance": 2850,
+            "trace": [
+              {
+                "at": 0,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair frame|stairs"
+              },
+              {
+                "at": 1,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair stairs|frame"
+              }
+            ],
+            "within_tolerance": true
+          },
+          {
+            "actual_end_design_x": 3700.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "context_adjustment_total": 300,
+            "deviation_design": 0.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1300,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 1850
+              }
+            ],
+            "harfbuzz_agrees": true,
+            "harfbuzz_total_advance": 3150,
+            "ink_outer_width_reference": 2426,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [],
+            "native_row": 337,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": 150,
+            "row_id": "R2",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3700.0,
+            "text": "BAB",
+            "tolerance_design": 2.0,
+            "total_advance": 3150,
+            "trace": [
+              {
+                "at": 0,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair stairs|frame"
+              },
+              {
+                "at": 1,
+                "kind": "XAdvance",
+                "value": -75,
+                "where": "GPOS lookup 0 (type 2):pair frame|stairs"
+              },
+              {
+                "anchor": 2,
+                "at": 2,
+                "kind": "context-chain3",
+                "lookup": 2,
+                "where": "GPOS lookup 1 (type 8)"
+              },
+              {
+                "at": 2,
+                "kind": "XAdvance",
+                "value": 300,
+                "where": "GPOS lookup 1 (type 8)->SP2"
+              }
+            ],
+            "within_tolerance": true
+          }
+        ]
+      },
+      "old_pair": {
+        "gpos_present": true,
+        "method": "Old film station: one shared adjacent-pair kern table; same pair => same adjustment, no word/row context.",
+        "pair_table": {
+          "formats": [
+            0
+          ],
+          "pair_count": 2,
+          "pairs": [
+            {
+              "adjustment": -75,
+              "left": "frame",
+              "present_in_table": true,
+              "right": "stairs"
+            },
+            {
+              "adjustment": -75,
+              "left": "stairs",
+              "present_in_table": true,
+              "right": "frame"
+            }
+          ],
+          "present": true,
+          "relevant_pair_count": 2,
+          "source": "kern",
+          "subtables": 1
+        },
+        "rows": [
+          {
+            "actual_end_design_x": 3400.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": 0.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 1850
+              }
+            ],
+            "ink_outer_width_reference": 2446,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [],
+            "native_row": 166,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": -150,
+            "row_id": "R1",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3400.0,
+            "text": "ABA",
+            "tolerance_design": 2.0,
+            "total_advance": 2850,
+            "trace": [
+              {
+                "adjustment": -75,
+                "at": 0,
+                "left": "frame",
+                "right": "stairs"
+              },
+              {
+                "adjustment": -75,
+                "at": 1,
+                "left": "stairs",
+                "right": "frame"
+              }
+            ],
+            "within_tolerance": true
+          },
+          {
+            "actual_end_design_x": 3400.0,
+            "base_total_advance": 3000,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "context_adjustment_total": 0,
+            "deviation_design": -300.0,
+            "glyphs": [
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 0
+              },
+              {
+                "advance_design": 925,
+                "base_advance": 1000,
+                "codepoint": 57601,
+                "glyph": "frame",
+                "origin_design": 925
+              },
+              {
+                "advance_design": 1000,
+                "base_advance": 1000,
+                "codepoint": 57602,
+                "glyph": "stairs",
+                "origin_design": 1850
+              }
+            ],
+            "ink_outer_width_reference": 2426,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [],
+            "native_row": 337,
+            "pair_adjustment_total": -150,
+            "positioning_delta_total": -150,
+            "row_id": "R2",
+            "shaped": true,
+            "start_design_x": 550.0,
+            "target_end_design_x": 3700.0,
+            "text": "BAB",
+            "tolerance_design": 2.0,
+            "total_advance": 2850,
+            "trace": [
+              {
+                "adjustment": -75,
+                "at": 0,
+                "left": "stairs",
+                "right": "frame"
+              },
+              {
+                "adjustment": -75,
+                "at": 1,
+                "left": "frame",
+                "right": "stairs"
+              }
+            ],
+            "within_tolerance": false
+          }
+        ]
+      }
+    },
+    "ticket": {
+      "glyphs": [
+        {
+          "codepoint": 57601,
+          "label": "A",
+          "name": "frame"
+        },
+        {
+          "codepoint": 57602,
+          "label": "B",
+          "name": "stairs"
+        }
+      ],
+      "old_priority": "R1",
+      "order_ref": "gsb_solo_227_2",
+      "rows": [
+        {
+          "codes": [
+            57601,
+            57602,
+            57601
+          ],
+          "end_column": 340.0,
+          "id": "R1",
+          "label": "第一行 · ABA",
+          "native_row": 166,
+          "text": "ABA"
+        },
+        {
+          "codes": [
+            57602,
+            57601,
+            57602
+          ],
+          "end_column": 370.0,
+          "id": "R2",
+          "label": "第二行 · BAB",
+          "native_row": 337,
+          "text": "BAB"
+        }
+      ],
+      "ruler": {
+        "evidence": {
+          "readings": {
+            "first_column": 55,
+            "row_1_end_column": 340,
+            "row_1_native_row": 166,
+            "row_2_end_column": 370,
+            "row_2_native_row": 337
+          },
+          "source": "Order statement for gsb_solo_227_2 (teaching paper ruler)",
+          "witness": "教学纸尺每100原像对应1000设计单位；两行固定首点均在原列55；第一行原行166的终尺在原列340；第二行原行337的终尺在原列370。"
+        },
+        "first_column": 55.0,
+        "kind": "teaching-paper-ruler",
+        "scale": {
+          "design_per_original": 10.0,
+          "design_units": 1000.0,
+          "original_units": 100.0
+        }
+      },
+      "schema": "letterbench.strip-ticket.v1",
+      "title": "教学纸尺工卡 · ABA / BAB 出片校样",
+      "tolerance_design": 2.0,
+      "weight": 100
+    },
+    "ticket_sha256": "2d1c39f6233517803c3f2396560df501821c2aaf1e5fc5dac9b0b9b73c687539",
+    "tolerance_design": 2.0,
+    "verdict": {
+      "findings_codes": [
+        "row_out_of_ruler"
+      ],
+      "glyphs_complete": true,
+      "new_all_rows_within_tolerance": true,
+      "old_failing_rows": [
+        "R2"
+      ],
+      "old_passing_rows": [
+        "R1"
+      ],
+      "ruler_evidence_complete": true
+    },
+    "weight": 100
+  },
+  "negative_upload_check": {
+    "findings": [
+      {
+        "characters": "U+E101 U+E102",
+        "code": "required_glyph_missing",
+        "codepoints": [
+          57601,
+          57602
+        ],
+        "detail": "The selected font does not contain the specified original characters/outlines.",
+        "rows": [
+          "R1",
+          "R2"
+        ],
+        "severity": "block"
+      }
+    ],
+    "font": {
+      "axis": null,
+      "bytes": 759720,
+      "has_gpos": true,
+      "has_kern": true,
+      "kern_pair_count": 2727,
+      "name": "DejaVu Sans",
+      "sha256": "abdc775b21b1bc470d50c97e790d276f2054b7504e56e5bd3e64f48d68582322",
+      "units_per_em": 2048
+    },
+    "font_label": "Uploaded same-kind TTF: DejaVuSans.ttf",
+    "independent_shaping": {
+      "builtin_agrees_all_rows": true,
+      "engine": "uharfbuzz 0.57.0",
+      "harfbuzz_version": "15.0.0",
+      "rows": [
+        {
+          "advances": [
+            1229,
+            1229,
+            1229
+          ],
+          "harfbuzz_total_advance": 3687,
+          "row_id": "R1"
+        },
+        {
+          "advances": [
+            1229,
+            1229,
+            1229
+          ],
+          "harfbuzz_total_advance": 3687,
+          "row_id": "R2"
+        }
+      ]
+    },
+    "ruler": {
+      "factor": 10.0,
+      "first_column": 55.0,
+      "rows": [
+        {
+          "end_column": 340.0,
+          "required_advance": 2850.0,
+          "row_id": "R1",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3400.0
+        },
+        {
+          "end_column": 370.0,
+          "required_advance": 3150.0,
+          "row_id": "R2",
+          "start_design_x": 550.0,
+          "target_end_design_x": 3700.0
+        }
+      ],
+      "start_design_x": 550.0
+    },
+    "schema": "letterbench.strip-measure.v1",
+    "stations": {
+      "new_context": {
+        "gpos_present": true,
+        "method": "New station: current font GPOS context positioning (pair + contextual rules); builtin interpreter plus optional HarfBuzz readback.",
+        "pair_table": {
+          "formats": [
+            0
+          ],
+          "pair_count": 2727,
+          "pairs": [],
+          "present": true,
+          "relevant_pair_count": 0,
+          "source": "kern",
+          "subtables": 1
+        },
+        "rows": [
+          {
+            "actual_end_design_x": null,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "deviation_design": null,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [
+              57601,
+              57602,
+              57601
+            ],
+            "native_row": 166,
+            "row_id": "R1",
+            "shaped": false,
+            "text": "ABA",
+            "total_advance": null,
+            "within_tolerance": null
+          },
+          {
+            "actual_end_design_x": null,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "deviation_design": null,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [
+              57602,
+              57601,
+              57602
+            ],
+            "native_row": 337,
+            "row_id": "R2",
+            "shaped": false,
+            "text": "BAB",
+            "total_advance": null,
+            "within_tolerance": null
+          }
+        ]
+      },
+      "old_pair": {
+        "gpos_present": true,
+        "method": "Old film station: one shared adjacent-pair kern table; same pair => same adjustment, no word/row context.",
+        "pair_table": {
+          "formats": [
+            0
+          ],
+          "pair_count": 2727,
+          "pairs": [],
+          "present": true,
+          "relevant_pair_count": 0,
+          "source": "kern",
+          "subtables": 1
+        },
+        "rows": [
+          {
+            "actual_end_design_x": null,
+            "codes": [
+              57601,
+              57602,
+              57601
+            ],
+            "deviation_design": null,
+            "label": "第一行 · ABA",
+            "missing_codepoints": [
+              57601,
+              57602,
+              57601
+            ],
+            "native_row": 166,
+            "row_id": "R1",
+            "shaped": false,
+            "text": "ABA",
+            "total_advance": null,
+            "within_tolerance": null
+          },
+          {
+            "actual_end_design_x": null,
+            "codes": [
+              57602,
+              57601,
+              57602
+            ],
+            "deviation_design": null,
+            "label": "第二行 · BAB",
+            "missing_codepoints": [
+              57602,
+              57601,
+              57602
+            ],
+            "native_row": 337,
+            "row_id": "R2",
+            "shaped": false,
+            "text": "BAB",
+            "total_advance": null,
+            "within_tolerance": null
+          }
+        ]
+      }
+    },
+    "ticket": {
+      "glyphs": [
+        {
+          "codepoint": 57601,
+          "label": "A",
+          "name": "frame"
+        },
+        {
+          "codepoint": 57602,
+          "label": "B",
+          "name": "stairs"
+        }
+      ],
+      "old_priority": "R1",
+      "order_ref": "gsb_solo_227_2",
+      "rows": [
+        {
+          "codes": [
+            57601,
+            57602,
+            57601
+          ],
+          "end_column": 340.0,
+          "id": "R1",
+          "label": "第一行 · ABA",
+          "native_row": 166,
+          "text": "ABA"
+        },
+        {
+          "codes": [
+            57602,
+            57601,
+            57602
+          ],
+          "end_column": 370.0,
+          "id": "R2",
+          "label": "第二行 · BAB",
+          "native_row": 337,
+          "text": "BAB"
+        }
+      ],
+      "ruler": {
+        "evidence": {
+          "readings": {
+            "first_column": 55,
+            "row_1_end_column": 340,
+            "row_1_native_row": 166,
+            "row_2_end_column": 370,
+            "row_2_native_row": 337
+          },
+          "source": "Order statement for gsb_solo_227_2 (teaching paper ruler)",
+          "witness": "教学纸尺每100原像对应1000设计单位；两行固定首点均在原列55；第一行原行166的终尺在原列340；第二行原行337的终尺在原列370。"
+        },
+        "first_column": 55.0,
+        "kind": "teaching-paper-ruler",
+        "scale": {
+          "design_per_original": 10.0,
+          "design_units": 1000.0,
+          "original_units": 100.0
+        }
+      },
+      "schema": "letterbench.strip-ticket.v1",
+      "title": "教学纸尺工卡 · ABA / BAB 出片校样",
+      "tolerance_design": 2.0,
+      "weight": 100
+    },
+    "ticket_sha256": "2d1c39f6233517803c3f2396560df501821c2aaf1e5fc5dac9b0b9b73c687539",
+    "tolerance_design": 2.0,
+    "upload_note": "Negative control: a real same-bench TTF without U+E101/U+E102",
+    "verdict": {
+      "findings_codes": [
+        "required_glyph_missing"
+      ],
+      "glyphs_complete": false,
+      "new_all_rows_within_tolerance": true,
+      "old_failing_rows": [],
+      "old_passing_rows": [],
+      "ruler_evidence_complete": true
+    },
+    "weight": 100
+  },
+  "receipt_id": "2d74ea3817c541dab4f10d2b35351e48",
+  "release_file": "LetterBench-TeachingStrip-Release.ttf",
+  "release_sha256": "f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761"
+}

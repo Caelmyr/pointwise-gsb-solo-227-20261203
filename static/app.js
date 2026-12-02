@@ -60,6 +60,7 @@ function show(){
   $("start").hidden=!!s.project||s.tab!=="studio";
   $("studio").hidden=!s.project||s.tab!=="studio";
   $("proof").hidden=s.tab!=="proof";
+  $("strip").hidden=s.tab!=="strip";
   $("exchange").hidden=s.tab!=="exchange";
   for(const b of all("[data-tab]")){
     if(b.dataset.tab===s.tab)b.setAttribute("aria-current","page");
@@ -307,6 +308,177 @@ function downloadBundle(){
   link.click();
 }
 
+// --- Strip ruler alignment proof (出片校样) ---
+const st={ready:false,pid:null,fid:null,oid:null};
+const stripApi=()=>"/api/letters/"+st.pid;
+const stripOrderApi=()=>stripApi()+"/strip-orders/"+st.oid;
+const stripNum=v=>(v===null||v===undefined)?"—":Number(v).toLocaleString("en-US",{maximumFractionDigits:3});
+
+async function stripOpenTab(){
+  if(!st.ready){
+    const list=(await request("/api/projects")).projects;
+    $("strip-project").innerHTML=list.map(p=>`<option value="${p.id}">${encode(p.title)}</option>`).join("");
+    const saved=localStorage.getItem("letterbench.project");
+    if(list.some(p=>p.id===saved))$("strip-project").value=saved;
+    const ticket=await request("/api/strip-teaching-ticket");
+    $("strip-ticket").value=JSON.stringify(ticket,null,2);
+    $("strip-priority").value=ticket.old_priority||"R1";
+    st.ready=true;
+  }
+  await stripLoadProject();
+}
+
+async function stripLoadProject(){
+  st.pid=$("strip-project").value;
+  const project=await request(stripApi());
+  $("strip-face").innerHTML=project.faces.map(f=>`<option value="${f.id}">${encode(f.title)}</option>`).join("");
+  st.fid=$("strip-face").value||null;
+  await stripLoadOrders();
+  await stripLoadReceipts();
+}
+
+async function stripLoadOrders(){
+  const data=await request(stripApi()+"/strip-orders");
+  const orders=data.orders.filter(o=>o.face===st.fid);
+  $("strip-order").innerHTML=orders.map(o=>`<option value="${o.id}">${encode(o.title)} · ${o.release_sha?"release retained":"measured"} · ${encode((o.stamp||"").slice(0,19))}</option>`).join("")
+    ||`<option value="">No order yet — create one</option>`;
+  if(orders.length)st.oid=$("strip-order").value;
+}
+
+async function stripLoadReceipts(){
+  if(!st.fid){$("strip-receipt").innerHTML="";return;}
+  const data=await request(stripApi()+"/faces/"+st.fid+"/returned");
+  $("strip-receipt").innerHTML=`<option value="">Retained saved font (no return selected)</option>`+
+    data.received.map(r=>`<option value="${r.id}">${encode(r.title)} · ${encode(r.filename)}</option>`).join("");
+}
+
+function stripFindingsHtml(report){
+  if(!report.findings||!report.findings.length)
+    return `<div class="finding">Ruler evidence, specified original characters and promised rows are all present.</div>`;
+  const meta={ruler_evidence_missing:["block","Ruler original evidence missing"],
+    ruler_evidence_witness_incomplete:["","Ruler witness incomplete"],
+    required_glyph_missing:["block","Specified original characters missing"],
+    row_out_of_ruler:["fail","Promised row actually off the ruler"]};
+  return report.findings.map(f=>{
+    const [cls,title]=meta[f.code]||["",f.code];
+    let detail=f.detail||"";
+    if(f.code==="required_glyph_missing")
+      detail=`Missing ${f.characters||(f.codepoints||[]).map(c=>"U+"+Number(c).toString(16).toUpperCase()).join(" ")} on rows ${(f.rows||[]).join(", ")}`;
+    if(f.code==="row_out_of_ruler")
+      detail=`${f.station} / ${f.row_id}: measured ${f.measured_total} design units vs target ${f.target_advance}; deviation ${f.deviation_design}`;
+    return `<div class="finding ${cls}"><strong>${encode(title)}</strong> — ${encode(detail)}</div>`;
+  }).join("");
+}
+
+function stripTable(report,station,title){
+  const data=report.stations[station];
+  const pt=data.pair_table||{};
+  const pairs=(pt.pairs||[]).map(p=>`${encode(p.left)}|${encode(p.right)}=${p.adjustment}${p.present_in_table===false?" (absent)":""}`).join(", ")||"none";
+  const tableSize=pt.pair_count!=null?` · ${pt.pair_count} pair(s) in the font table`:"";
+  const trs=data.rows.map(r=>{
+    const cls=r.within_tolerance===true?"strip-pass":r.within_tolerance===false?"strip-fail":"";
+    const verdict=r.within_tolerance===true?"PASS":r.within_tolerance===false?"OFF-RULER":"NOT JUDGED";
+    return `<tr>
+      <td>${encode(r.row_id)}<br><small>${encode(r.text)} · paper row ${r.native_row}</small></td>
+      <td>${(r.codes||[]).map(c=>"U+"+Number(c).toString(16).toUpperCase()).join("<br>")}</td>
+      <td class="num">${stripNum(r.base_total_advance)}</td>
+      <td class="num">${r.pair_adjustment_total??"—"}</td>
+      <td class="num">${r.context_adjustment_total??"—"}</td>
+      <td class="num"><strong>${stripNum(r.total_advance)}</strong></td>
+      <td class="num">${stripNum(r.start_design_x)} → ${stripNum(r.target_end_design_x)}<br>actual ${stripNum(r.actual_end_design_x)}</td>
+      <td class="num ${cls}">${r.deviation_design===null||r.deviation_design===undefined?"—":(r.deviation_design>0?"+":"")+r.deviation_design} / ±${report.tolerance_design}<br>${verdict}</td>
+      <td>${r.harfbuzz_total_advance!=null?`HB ${r.harfbuzz_total_advance} ${r.harfbuzz_agrees?"✓":"✗"}`:""}</td>
+    </tr>`;
+  }).join("");
+  return `<h3 style="margin:14px 0 4px">${title}</h3>
+    <p class="brief">${encode(data.method)}<br>Shared pair table (${encode(pt.source)}${tableSize}); relevant pairs: ${pairs}</p>
+    <table class="strip-table"><thead><tr><th>Row</th><th>Codes</th><th>Base advance</th><th>Pair Δ</th><th>Context Δ</th><th>Final advance</th><th>Start → target / actual end (design u)</th><th>Deviation / verdict</th><th>HarfBuzz</th></tr></thead><tbody>${trs}</tbody></table>`;
+}
+
+function stripPlanHtml(report){
+  const plan=report.plan||report.recommended_plan;
+  if(!plan)return "";
+  const pairs=(plan.pairs||[]).map(p=>`<code>${encode(p.left)}→${encode(p.right)}: ${p.adjustment}</code>`).join(" ");
+  const rules=(plan.context_rules||[]).map(r=>`<code>${encode(r.row_id)} ${(r.sequence||[]).join("-")} +${r.delta_x_advance}</code>`).join(" ");
+  return `<div class="strip-plan"><h3>Common-font positioning plan</h3>
+    <p><strong>Old-station directly committed row:</strong> ${encode(plan.policy_row)} ｜ <strong>shared pair values:</strong> ${pairs||"—"}</p>
+    <p><strong>New-station font-level context rules:</strong> ${rules||"none — the pair layer already reaches every row"}</p>
+    <p class="brief">${encode(plan.rationale||"")}</p></div>`;
+}
+
+function stripRender(payload){
+  const report=payload.report,order=payload.order,check=payload.check;
+  st.oid=order.id;
+  $("strip-findings").innerHTML=stripFindingsHtml(report);
+  const v=report.verdict||{};
+  const chips=`<span class="strip-chip ${v.new_all_rows_within_tolerance?"ok":"no"}">NEW station all rows on ruler: ${v.new_all_rows_within_tolerance?"YES":"NO"}</span>
+    <span class="strip-chip ${(v.old_passing_rows||[]).length?"ok":"no"}">OLD direct output row(s): ${encode((v.old_passing_rows||[]).join(", ")||"none")}</span>
+    <span class="strip-chip ${(v.old_failing_rows||[]).length?"no":"ok"}">OLD row(s) needing separate handling: ${encode((v.old_failing_rows||[]).join(", ")||"none")}</span>
+    <span class="strip-chip">font ${encode((report.font.sha256||"").slice(0,12))} · ${encode(report.font.name||"")}</span>`;
+  $("strip-report").innerHTML=`<div style="margin:10px 0">${chips}</div>${stripPlanHtml(report)}`+
+    stripTable(report,"old_pair","Old station — one shared adjacent-pair table (legacy kern, context-free)")+
+    stripTable(report,"new_context","New station — current-font context positioning (GPOS)");
+  const img=$("strip-image");
+  img.hidden=false;
+  img.src=`${stripOrderApi()}/proof.png?check=${check.id}&t=${Date.now()}`;
+  $("strip-png").href=`${stripOrderApi()}/proof.png?check=${check.id}`;
+  $("strip-csv").href=`${stripOrderApi()}/report.csv?check=${check.id}`;
+  const dl=$("strip-download");
+  if(order.release_sha){dl.hidden=false;dl.href=`${stripOrderApi()}/release.ttf`;}else dl.hidden=true;
+  $("strip-meta").textContent=`Order ${order.id.slice(0,8)} · ${order.checks.length} retained readbacks · release ${order.release_sha?order.release_sha.slice(0,12):"not finalized"} · latest check ${check.kind} ${check.id.slice(0,8)}`;
+  $("strip-order").value=order.id;
+  const checkSel=$("strip-check");
+  checkSel.innerHTML=(order.checks||[]).map(c=>`<option value="${c.id}" ${c.id===check.id?"selected":""}>${encode(c.kind)} · ${encode((c.stamp||"").replace("T"," ").slice(0,19))} · ${encode((c.source_label||"").slice(0,42))}</option>`).join("");
+  checkSel.value=check.id;
+}
+
+$("strip-project").addEventListener("change",act(stripLoadProject));
+$("strip-face").addEventListener("change",act(async()=>{st.fid=$("strip-face").value;await stripLoadOrders();await stripLoadReceipts();}));
+$("strip-create").addEventListener("click",act(async()=>{
+  if(!st.fid)throw new Error("Choose a saved face first.");
+  const ticket=json($("strip-ticket").value,"ticket JSON");
+  const payload=await post(stripApi()+"/strip-orders",{face:st.fid,ticket});
+  await stripLoadOrders();stripRender(payload);
+  flash("Strip order retained; the saved font was read under both station methods.");
+}));
+$("strip-finalize").addEventListener("click",act(async()=>{
+  if(!$("strip-order").value)throw new Error("Create an order first.");
+  const payload=await post(stripOrderApi()+"/finalize",{old_priority:$("strip-priority").value});
+  await stripLoadOrders();await stripLoadReceipts();stripRender(payload);
+  flash("Release TTF finalized from this saved font and re-measured on both stations.");
+}));
+$("strip-reopen").addEventListener("click",act(async()=>{
+  if(!$("strip-order").value)throw new Error("Choose a saved order.");
+  const payload=await request(stripOrderApi()+"/latest");
+  stripRender(payload);flash("Order reopened with its latest retained readback.");
+}));
+$("strip-view-check").addEventListener("click",act(async()=>{
+  const cid=$("strip-check").value;
+  if(!st.oid||!cid)throw new Error("Choose a retained readback.");
+  const payload=await request(stripOrderApi()+"/checks/"+cid);
+  stripRender(payload);flash("Opened the selected retained station readback.");
+}));
+$("strip-recheck-receipt").addEventListener("click",act(async()=>{
+  if(!$("strip-order").value)throw new Error("Choose an order first.");
+  const rid=$("strip-receipt").value;
+  if(!rid)throw new Error("Import or choose an independently returned TTF first.");
+  const payload=await post(stripOrderApi()+"/check",{source:"receipt",receipt:rid});
+  stripRender(payload);flash("The returned TTF was re-checked under the old and new positioning methods.");
+}));
+$("strip-import-form").addEventListener("submit",act(async e=>{
+  e.preventDefault();
+  if(!$("strip-order").value)throw new Error("Create an order first.");
+  const file=$("strip-return-file").files[0];
+  if(!file)throw new Error("Choose the independently delivered TTF.");
+  const fd=new FormData();
+  fd.append("font",file);
+  fd.append("title",$("strip-return-title").value||("Return "+file.name));
+  const receipt=await upload(stripApi()+"/faces/"+st.fid+"/returned",fd);
+  await stripLoadReceipts();$("strip-receipt").value=receipt.id;
+  const payload=await post(stripOrderApi()+"/check",{source:"receipt",receipt:receipt.id});
+  stripRender(payload);flash("Returned font retained via Import returned font; the order was rechecked.");
+}));
+
 function compareDialog(){
   modal("Compare two retained original readings",`<form><label>First reading ID<input name="first" value="${s.reading?.id||""}" required></label>
     <label>Independent reading ID<input name="second" required></label><button class="primary">Compare original outlines</button>
@@ -344,7 +516,7 @@ $("project").addEventListener("change",act(e=>openProject(e.target.value)));
 $("face").addEventListener("change",act(e=>openFace(e.target.value)));
 $("sources").addEventListener("click",act(async e=>{const item=e.target.closest("[data-source]");if(item)await openSource(item.dataset.source);}));
 for(const button of all("[data-view]"))button.addEventListener("click",()=>{s.view=button.dataset.view;paint();});
-for(const button of all("[data-tab]"))button.addEventListener("click",act(async()=>{s.tab=button.dataset.tab;show();if(s.tab==="proof")await openFace(s.face?.id||s.project?.faces[0]?.id);}));
+for(const button of all("[data-tab]"))button.addEventListener("click",act(async()=>{s.tab=button.dataset.tab;show();if(s.tab==="proof")await openFace(s.face?.id||s.project?.faces[0]?.id);if(s.tab==="strip")await stripOpenTab();}));
 $("image").addEventListener("click",act(async e=>{
   if(s.view==="ink"){flash("Open the full original to use the native pixel probe.");return;}
   const bounds=e.currentTarget.getBoundingClientRect();

@@ -1,0 +1,5 @@
+order_ref,row_id,row_label,native_row,string,station,codepoints,base_total_advance,positioning_delta,total_advance,start_design_x,target_end_design_x,actual_end_design_x,deviation_design,tolerance,within_tolerance,missing_codepoints,font_sha256
+gsb_solo_227_2,R1,第一行 · ABA,166,ABA,old_pair,U+E101 U+E102 U+E101,3000,-150,2850,550.0,3400.0,3400.0,0.0,2.0,True,,f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761
+gsb_solo_227_2,R2,第二行 · BAB,337,BAB,old_pair,U+E102 U+E101 U+E102,3000,-150,2850,550.0,3700.0,3400.0,-300.0,2.0,False,,f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761
+gsb_solo_227_2,R1,第一行 · ABA,166,ABA,new_context,U+E101 U+E102 U+E101,3000,-150,2850,550.0,3400.0,3400.0,0.0,2.0,True,,f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761
+gsb_solo_227_2,R2,第二行 · BAB,337,BAB,new_context,U+E102 U+E101 U+E102,3000,150,3150,550.0,3700.0,3700.0,0.0,2.0,True,,f97f861f2218723a103215804bd1a1604212d8f0336b4b0956e2c3b0240a7761
