@@ -1,0 +1,122 @@
+{
+ "dark/0-combined/A-only": [
+  40,
+  30,
+  20
+ ],
+ "dark/0-combined/B-only": [
+  85,
+  70,
+  35
+ ],
+ "dark/0-combined/shared": [
+  105,
+  85,
+  45
+ ],
+ "dark/0-combined/paper": [
+  0,
+  0,
+  0
+ ],
+ "dark/1-slot0-A-only/A-only": [
+  40,
+  30,
+  20
+ ],
+ "dark/1-slot0-A-only/B-only": [
+  0,
+  0,
+  0
+ ],
+ "dark/1-slot0-A-only/shared": [
+  40,
+  30,
+  20
+ ],
+ "dark/1-slot0-A-only/paper": [
+  0,
+  0,
+  0
+ ],
+ "dark/2-slot1-B-only/A-only": [
+  0,
+  0,
+  0
+ ],
+ "dark/2-slot1-B-only/B-only": [
+  85,
+  70,
+  35
+ ],
+ "dark/2-slot1-B-only/shared": [
+  85,
+  70,
+  35
+ ],
+ "dark/2-slot1-B-only/paper": [
+  0,
+  0,
+  0
+ ],
+ "light/0-combined/A-only": [
+  160,
+  150,
+  140
+ ],
+ "light/0-combined/B-only": [
+  205,
+  190,
+  155
+ ],
+ "light/0-combined/shared": [
+  165,
+  145,
+  105
+ ],
+ "light/0-combined/paper": [
+  240,
+  240,
+  240
+ ],
+ "light/1-slot0-A-only/A-only": [
+  160,
+  150,
+  140
+ ],
+ "light/1-slot0-A-only/B-only": [
+  240,
+  240,
+  240
+ ],
+ "light/1-slot0-A-only/shared": [
+  160,
+  150,
+  140
+ ],
+ "light/1-slot0-A-only/paper": [
+  240,
+  240,
+  240
+ ],
+ "light/2-slot1-B-only/A-only": [
+  240,
+  240,
+  240
+ ],
+ "light/2-slot1-B-only/B-only": [
+  205,
+  190,
+  155
+ ],
+ "light/2-slot1-B-only/shared": [
+  205,
+  190,
+  155
+ ],
+ "light/2-slot1-B-only/paper": [
+  240,
+  240,
+  240
+ ]
+}
