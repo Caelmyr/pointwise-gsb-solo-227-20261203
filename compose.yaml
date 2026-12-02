@@ -1,0 +1,17 @@
+name: letterbench227
+services:
+  workbench:
+    image: letterbench-workbench:230
+    network_mode: bridge
+    build: .
+    ports:
+      - "127.0.0.1:${LETTERBENCH_PORT:-20630}:8080"
+    volumes:
+      - font_archive:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  font_archive:

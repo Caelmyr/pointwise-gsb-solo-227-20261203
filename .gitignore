@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.wheelhouse/*
+!.wheelhouse/.gitkeep
+.data/
+.DS_Store

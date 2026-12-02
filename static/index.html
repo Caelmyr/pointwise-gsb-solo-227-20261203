@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LetterBench · Type specimen workbench</title>
+<link rel="stylesheet" href="/static/site.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<header class="mast">
+  <a class="brand" href="/">LetterBench<span>Type specimen workbench</span></a>
+  <nav aria-label="Workbench"><button data-tab="studio">Originals</button><button data-tab="proof">Font proof</button><button data-tab="exchange">Exchange</button></nav>
+  <button id="new">New project</button>
+</header>
+<div role="status" id="notice" hidden></div>
+<main>
+<section id="start" class="welcome" hidden>
+  <div><p class="eyebrow">Type specimen studio</p><h1>From printed ink<br>to an actual face.</h1>
+    <p>Register scanned glyph masters, inspect the contour evidence, and render a real variable font at its chosen weights.</p>
+    <button id="demo" class="primary">Open synthetic specimen family</button></div>
+  <div class="glyph-plate" aria-hidden="true"><span>Ag</span><small>LEAF 04 / MASTER PAPER</small></div>
+</section>
+<section id="studio" hidden>
+  <header class="section-top"><div><p class="eyebrow">Program-generated originals</p><h1 id="current-title">Originals</h1></div>
+    <div class="controls"><label>Project<select id="project" aria-label="Project"></select></label><button id="import" class="primary">Import original</button></div></header>
+  <div class="studio">
+    <aside class="surface catalogue"><h2>Master plates</h2><div id="sources"></div></aside>
+    <article class="surface stage"><div class="source-head"><div><h2 id="source-name"></h2><p id="source-meta"></p></div>
+      <div class="controls"><button data-view="native">Original</button><button data-view="observed">Support</button><button data-view="outline">Outline</button><button data-view="ink">Ink crop</button></div></div>
+      <div class="plate"><img id="image" alt="Original type specimen" hidden><p id="empty-source">Choose an original plate or import a scan.</p></div>
+      <div class="source-foot"><output id="point">Tap an original pixel to read its colour.</output><div id="source-actions" class="controls"></div></div>
+    </article>
+    <aside class="surface inspect"><h2>Outline reading</h2><div id="outlines"></div><div class="controls side-tools">
+      <button id="trace" class="primary">Read contours</button><button id="compare">Compare masters</button><button id="diagnostics">Optical tools</button><button id="register">Register plate</button></div></aside>
+  </div>
+</section>
+<section id="proof" hidden>
+  <header class="section-top"><div><p class="eyebrow">OpenType release archive</p><h1>Font proof</h1></div>
+    <div class="controls"><label>Saved face<select id="face" aria-label="Saved face"></select></label><button id="compile" class="primary">Compile font</button></div></header>
+  <div id="work-proof"></div>
+</section>
+<section id="exchange" hidden>
+  <header class="section-top"><div><p class="eyebrow">Local evidence bundles</p><h1>Verify a delivery</h1></div></header>
+  <form id="exchange-form" class="surface form"><label>Original evidence ZIP<input name="packet" type="file" accept=".zip" required></label>
+    <label>Method<select name="mode"><option value="replay">Reproduce source and font proof</option><option value="receipt">Check received files</option></select></label>
+    <button class="primary">Replay delivery</button></form>
+  <div id="exchange-output"></div>
+</section>
+</main>
+<dialog id="modal"><section><header><h2 id="dialog-heading"></h2><form method="dialog"><button aria-label="Close">×</button></form></header><div id="dialog-body"></div></section></dialog>
+</body>
+</html>
