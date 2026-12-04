@@ -1,0 +1,6277 @@
+{
+ "factory-13.ttf": {
+  "file": "factory-13.ttf",
+  "path": "/workspace/data/subset-native-inputs/factory-13.ttf",
+  "sha256": "7e167e9b1dc74fd929c530daf443ef2aafcfbc0d3b7a47028571d5b7ba35158e",
+  "bytes": 1636,
+  "tables": [
+   "GlyphOrder",
+   "OS/2",
+   "cmap",
+   "fvar",
+   "glyf",
+   "gvar",
+   "head",
+   "hhea",
+   "hmtx",
+   "loca",
+   "maxp",
+   "name",
+   "post"
+  ],
+  "unitsPerEm": 1000,
+  "indexToLocFormat": 0,
+  "numberOfHMetrics": 5,
+  "fvar": {
+   "axes": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 1000.0
+    }
+   ],
+   "instances": []
+  },
+  "gvar": {
+   ".notdef": [],
+   "frame": [],
+   "stairs": [
+    {
+     "axes": {
+      "wght": [
+       0.0,
+       1.0,
+       1.0
+      ]
+     },
+     "n_deltas": 16
+    }
+   ],
+   "shopSharedFrame": [],
+   "signA": [],
+   "signB": []
+  },
+  "cmap_tables": [
+   {
+    "format": 4,
+    "platformID": 0,
+    "platEncID": 3,
+    "language": 0,
+    "nmap": 5,
+    "map": {
+     "U+E101": "frame",
+     "U+E102": "stairs",
+     "U+E103": "signA",
+     "U+E104": "signB",
+     "U+E105": "shopSharedFrame"
+    }
+   },
+   {
+    "format": 4,
+    "platformID": 3,
+    "platEncID": 1,
+    "language": 0,
+    "nmap": 5,
+    "map": {
+     "U+E101": "frame",
+     "U+E102": "stairs",
+     "U+E103": "signA",
+     "U+E104": "signB",
+     "U+E105": "shopSharedFrame"
+    }
+   }
+  ],
+  "cmap_union": {
+   "U+E101": [
+    "frame"
+   ],
+   "U+E102": [
+    "stairs"
+   ],
+   "U+E103": [
+    "signA"
+   ],
+   "U+E104": [
+    "signB"
+   ],
+   "U+E105": [
+    "shopSharedFrame"
+   ]
+  },
+  "accounting": {
+   "num_glyphs": 6,
+   "maxp_numGlyphs": 6,
+   "order": [
+    ".notdef",
+    "frame",
+    "stairs",
+    "shopSharedFrame",
+    "signA",
+    "signB"
+   ],
+   "rows": [
+    {
+     "slot": 0,
+     "glyph": ".notdef",
+     "kind": "simple",
+     "numberOfContours": 3,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": false,
+     "is_notdef": true
+    },
+    {
+     "slot": 1,
+     "glyph": "frame",
+     "kind": "simple",
+     "numberOfContours": 5,
+     "mapped_codepoints": [
+      "U+E101"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 2,
+     "glyph": "stairs",
+     "kind": "simple",
+     "numberOfContours": 1,
+     "mapped_codepoints": [
+      "U+E102"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 3,
+     "glyph": "shopSharedFrame",
+     "kind": "simple",
+     "numberOfContours": 2,
+     "mapped_codepoints": [
+      "U+E105"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 4,
+     "glyph": "signA",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E103"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 5,
+     "glyph": "signB",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E104"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    }
+   ],
+   "cmap_targets": [
+    "frame",
+    "shopSharedFrame",
+    "signA",
+    "signB",
+    "stairs"
+   ],
+   "component_closure": [],
+   "all_slots_counted": false
+  },
+  "glyphs": {
+   ".notdef": {
+    "advance": 1000,
+    "lsb": 260,
+    "kind": "simple",
+    "numberOfContours": 3,
+    "n_points": 9,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        260,
+        230
+       ],
+       [
+        500,
+        735
+       ],
+       [
+        740,
+        230
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -121200.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        420,
+        328
+       ],
+       [
+        580,
+        328
+       ],
+       [
+        500,
+        514
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": 14880.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        430,
+        125
+       ],
+       [
+        570,
+        125
+       ],
+       [
+        500,
+        70
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3850.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     260,
+     70,
+     740,
+     735
+    ]
+   },
+   "frame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 5,
+    "n_points": 25,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        120
+       ],
+       [
+        805,
+        190
+       ],
+       [
+        858,
+        120
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        260
+       ],
+       [
+        805,
+        330
+       ],
+       [
+        858,
+        260
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        400
+       ],
+       [
+        805,
+        470
+       ],
+       [
+        858,
+        400
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     858,
+     623
+    ]
+   },
+   "stairs": {
+    "advance": 1000,
+    "lsb": 190,
+    "kind": "simple",
+    "numberOfContours": 1,
+    "n_points": 12,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        190,
+        511
+       ],
+       [
+        371,
+        511
+       ],
+       [
+        446,
+        404
+       ],
+       [
+        595,
+        372
+       ],
+       [
+        652,
+        245
+       ],
+       [
+        766,
+        178
+       ],
+       [
+        764,
+        0
+       ],
+       [
+        583,
+        0
+       ],
+       [
+        402,
+        -1
+       ],
+       [
+        221,
+        -1
+       ],
+       [
+        190,
+        149
+       ],
+       [
+        190,
+        330
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 12,
+      "signed_area": -224110.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     190,
+     -1,
+     766,
+     511
+    ]
+   },
+   "shopSharedFrame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 2,
+    "n_points": 16,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "signA": {
+    "advance": 2680,
+    "lsb": 170,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "tx": 0,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       740.0,
+       0.0
+      ],
+      "tx": 740,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     1506,
+     623
+    ]
+   },
+   "signB": {
+    "advance": 2680,
+    "lsb": 180,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       10.0,
+       0.0
+      ],
+      "tx": 10,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       920.0,
+       0.0
+      ],
+      "tx": 920,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 2,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1840.0,
+       0.0
+      ],
+      "tx": 1840,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     180,
+     -1,
+     2606,
+     623
+    ]
+   }
+  },
+  "weight_audit": [
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57605,
+    "char": "U+E105",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 2,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 22,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57605,
+    "char": "U+E105",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 2,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 61,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57605,
+    "char": "U+E105",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 2,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame"
+    ]
+   }
+  ]
+ },
+ "machine-41.ttf": {
+  "file": "machine-41.ttf",
+  "path": "/workspace/data/subset-native-inputs/machine-41.ttf",
+  "sha256": "71ba9d9ab8ef3da29a2fb8e2260bcf1463c871033a51e521bc1e58b91c3986fe",
+  "bytes": 1312,
+  "tables": [
+   "GlyphOrder",
+   "OS/2",
+   "cmap",
+   "fvar",
+   "glyf",
+   "gvar",
+   "head",
+   "hhea",
+   "hmtx",
+   "loca",
+   "maxp",
+   "name",
+   "post"
+  ],
+  "unitsPerEm": 1000,
+  "indexToLocFormat": 0,
+  "numberOfHMetrics": 4,
+  "fvar": {
+   "axes": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 1000.0
+    }
+   ],
+   "instances": []
+  },
+  "gvar": {
+   ".notdef": [],
+   "frame": [],
+   "shopSharedFrame": [],
+   "signA": [],
+   "signB": []
+  },
+  "cmap_tables": [
+   {
+    "format": 4,
+    "platformID": 0,
+    "platEncID": 3,
+    "language": 0,
+    "nmap": 3,
+    "map": {
+     "U+E101": "frame",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   },
+   {
+    "format": 4,
+    "platformID": 3,
+    "platEncID": 1,
+    "language": 0,
+    "nmap": 3,
+    "map": {
+     "U+E101": "frame",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   }
+  ],
+  "cmap_union": {
+   "U+E101": [
+    "frame"
+   ],
+   "U+E103": [
+    "signA"
+   ],
+   "U+E104": [
+    "signB"
+   ]
+  },
+  "accounting": {
+   "num_glyphs": 5,
+   "maxp_numGlyphs": 5,
+   "order": [
+    ".notdef",
+    "frame",
+    "shopSharedFrame",
+    "signA",
+    "signB"
+   ],
+   "rows": [
+    {
+     "slot": 0,
+     "glyph": ".notdef",
+     "kind": "simple",
+     "numberOfContours": 3,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": false,
+     "is_notdef": true
+    },
+    {
+     "slot": 1,
+     "glyph": "frame",
+     "kind": "simple",
+     "numberOfContours": 5,
+     "mapped_codepoints": [
+      "U+E101"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 2,
+     "glyph": "shopSharedFrame",
+     "kind": "simple",
+     "numberOfContours": 2,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 3,
+     "glyph": "signA",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E103"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 4,
+     "glyph": "signB",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E104"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    }
+   ],
+   "cmap_targets": [
+    "frame",
+    "signA",
+    "signB"
+   ],
+   "component_closure": [
+    "shopSharedFrame"
+   ],
+   "all_slots_counted": true
+  },
+  "glyphs": {
+   ".notdef": {
+    "advance": 1000,
+    "lsb": 260,
+    "kind": "simple",
+    "numberOfContours": 3,
+    "n_points": 9,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        260,
+        230
+       ],
+       [
+        500,
+        735
+       ],
+       [
+        740,
+        230
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -121200.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        420,
+        328
+       ],
+       [
+        580,
+        328
+       ],
+       [
+        500,
+        514
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": 14880.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        430,
+        125
+       ],
+       [
+        570,
+        125
+       ],
+       [
+        500,
+        70
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3850.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     260,
+     70,
+     740,
+     735
+    ]
+   },
+   "frame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 5,
+    "n_points": 25,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        120
+       ],
+       [
+        805,
+        190
+       ],
+       [
+        858,
+        120
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        260
+       ],
+       [
+        805,
+        330
+       ],
+       [
+        858,
+        260
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        400
+       ],
+       [
+        805,
+        470
+       ],
+       [
+        858,
+        400
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     858,
+     623
+    ]
+   },
+   "shopSharedFrame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 2,
+    "n_points": 16,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "signA": {
+    "advance": 2680,
+    "lsb": 170,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "tx": 0,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       740.0,
+       0.0
+      ],
+      "tx": 740,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     1506,
+     623
+    ]
+   },
+   "signB": {
+    "advance": 2680,
+    "lsb": 180,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       10.0,
+       0.0
+      ],
+      "tx": 10,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       920.0,
+       0.0
+      ],
+      "tx": 920,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 2,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1840.0,
+       0.0
+      ],
+      "tx": 1840,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     180,
+     -1,
+     2606,
+     623
+    ]
+   }
+  },
+  "weight_audit": [
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   }
+  ]
+ },
+ "machine-46.ttf": {
+  "file": "machine-46.ttf",
+  "path": "/workspace/data/subset-native-inputs/machine-46.ttf",
+  "sha256": "966e559a0d8f43aadd886eb91361d38e97d33b8d338add292432522a795412b9",
+  "bytes": 1456,
+  "tables": [
+   "GlyphOrder",
+   "OS/2",
+   "cmap",
+   "fvar",
+   "glyf",
+   "gvar",
+   "head",
+   "hhea",
+   "hmtx",
+   "loca",
+   "maxp",
+   "name",
+   "post"
+  ],
+  "unitsPerEm": 1000,
+  "indexToLocFormat": 0,
+  "numberOfHMetrics": 4,
+  "fvar": {
+   "axes": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 1000.0
+    }
+   ],
+   "instances": []
+  },
+  "gvar": {
+   ".notdef": [],
+   "frame": [],
+   "shopSharedFrame": [],
+   "signA": [],
+   "signB": []
+  },
+  "cmap_tables": [
+   {
+    "format": 4,
+    "platformID": 0,
+    "platEncID": 3,
+    "language": 0,
+    "nmap": 3,
+    "map": {
+     "U+E101": "frame",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   },
+   {
+    "format": 4,
+    "platformID": 3,
+    "platEncID": 1,
+    "language": 0,
+    "nmap": 3,
+    "map": {
+     "U+E101": "frame",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   }
+  ],
+  "cmap_union": {
+   "U+E101": [
+    "frame"
+   ],
+   "U+E103": [
+    "signA"
+   ],
+   "U+E104": [
+    "signB"
+   ]
+  },
+  "accounting": {
+   "num_glyphs": 5,
+   "maxp_numGlyphs": 5,
+   "order": [
+    ".notdef",
+    "frame",
+    "shopSharedFrame",
+    "signA",
+    "signB"
+   ],
+   "rows": [
+    {
+     "slot": 0,
+     "glyph": ".notdef",
+     "kind": "simple",
+     "numberOfContours": 3,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": false,
+     "is_notdef": true
+    },
+    {
+     "slot": 1,
+     "glyph": "frame",
+     "kind": "simple",
+     "numberOfContours": 5,
+     "mapped_codepoints": [
+      "U+E101"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 2,
+     "glyph": "shopSharedFrame",
+     "kind": "simple",
+     "numberOfContours": 2,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 3,
+     "glyph": "signA",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E103"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 4,
+     "glyph": "signB",
+     "kind": "simple",
+     "numberOfContours": 6,
+     "mapped_codepoints": [
+      "U+E104"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    }
+   ],
+   "cmap_targets": [
+    "frame",
+    "signA",
+    "signB"
+   ],
+   "component_closure": [
+    "shopSharedFrame"
+   ],
+   "all_slots_counted": true
+  },
+  "glyphs": {
+   ".notdef": {
+    "advance": 1000,
+    "lsb": 260,
+    "kind": "simple",
+    "numberOfContours": 3,
+    "n_points": 9,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        260,
+        230
+       ],
+       [
+        500,
+        735
+       ],
+       [
+        740,
+        230
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -121200.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        420,
+        328
+       ],
+       [
+        580,
+        328
+       ],
+       [
+        500,
+        514
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": 14880.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        430,
+        125
+       ],
+       [
+        570,
+        125
+       ],
+       [
+        500,
+        70
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3850.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     260,
+     70,
+     740,
+     735
+    ]
+   },
+   "frame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 5,
+    "n_points": 25,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        120
+       ],
+       [
+        805,
+        190
+       ],
+       [
+        858,
+        120
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        260
+       ],
+       [
+        805,
+        330
+       ],
+       [
+        858,
+        260
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        400
+       ],
+       [
+        805,
+        470
+       ],
+       [
+        858,
+        400
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     858,
+     623
+    ]
+   },
+   "shopSharedFrame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 2,
+    "n_points": 16,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "signA": {
+    "advance": 2680,
+    "lsb": 170,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "tx": 0,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       740.0,
+       0.0
+      ],
+      "tx": 740,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     1506,
+     623
+    ]
+   },
+   "signB": {
+    "advance": 2680,
+    "lsb": 180,
+    "kind": "simple",
+    "numberOfContours": 6,
+    "n_points": 48,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        315,
+        503
+       ],
+       [
+        315,
+        334
+       ],
+       [
+        314,
+        165
+       ],
+       [
+        439,
+        120
+       ],
+       [
+        608,
+        120
+       ],
+       [
+        609,
+        289
+       ],
+       [
+        609,
+        458
+       ],
+       [
+        484,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        315,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        181,
+        623
+       ],
+       [
+        485,
+        623
+       ],
+       [
+        776,
+        609
+       ],
+       [
+        776,
+        304
+       ],
+       [
+        776,
+        -1
+       ],
+       [
+        471,
+        0
+       ],
+       [
+        180,
+        14
+       ],
+       [
+        180,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        1225,
+        503
+       ],
+       [
+        1225,
+        334
+       ],
+       [
+        1224,
+        165
+       ],
+       [
+        1349,
+        120
+       ],
+       [
+        1518,
+        120
+       ],
+       [
+        1519,
+        289
+       ],
+       [
+        1519,
+        458
+       ],
+       [
+        1394,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        1225,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        1091,
+        623
+       ],
+       [
+        1395,
+        623
+       ],
+       [
+        1686,
+        609
+       ],
+       [
+        1686,
+        304
+       ],
+       [
+        1686,
+        -1
+       ],
+       [
+        1381,
+        0
+       ],
+       [
+        1090,
+        14
+       ],
+       [
+        1090,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        2145,
+        503
+       ],
+       [
+        2145,
+        334
+       ],
+       [
+        2144,
+        165
+       ],
+       [
+        2269,
+        120
+       ],
+       [
+        2438,
+        120
+       ],
+       [
+        2439,
+        289
+       ],
+       [
+        2439,
+        458
+       ],
+       [
+        2314,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        2145,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        2011,
+        623
+       ],
+       [
+        2315,
+        623
+       ],
+       [
+        2606,
+        609
+       ],
+       [
+        2606,
+        304
+       ],
+       [
+        2606,
+        -1
+       ],
+       [
+        2301,
+        0
+       ],
+       [
+        2010,
+        14
+       ],
+       [
+        2010,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     180,
+     -1,
+     2606,
+     623
+    ]
+   }
+  },
+  "weight_audit": [
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signB"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signB"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signB"
+    ]
+   }
+  ]
+ },
+ "machine-51.ttf": {
+  "file": "machine-51.ttf",
+  "path": "/workspace/data/subset-native-inputs/machine-51.ttf",
+  "sha256": "362d1ede8c15d530eb28069b002b7469425a9d60c7a27cad239151adc1e49064",
+  "bytes": 1552,
+  "tables": [
+   "GlyphOrder",
+   "OS/2",
+   "cmap",
+   "fvar",
+   "glyf",
+   "gvar",
+   "head",
+   "hhea",
+   "hmtx",
+   "loca",
+   "maxp",
+   "name",
+   "post"
+  ],
+  "unitsPerEm": 1000,
+  "indexToLocFormat": 0,
+  "numberOfHMetrics": 4,
+  "fvar": {
+   "axes": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 1000.0
+    }
+   ],
+   "instances": []
+  },
+  "gvar": {
+   ".notdef": [],
+   "frame": [],
+   "stairs": [
+    {
+     "axes": {
+      "wght": [
+       0.0,
+       1.0,
+       1.0
+      ]
+     },
+     "n_deltas": 16
+    }
+   ],
+   "signA": [],
+   "signB": []
+  },
+  "cmap_tables": [
+   {
+    "format": 4,
+    "platformID": 0,
+    "platEncID": 3,
+    "language": 0,
+    "nmap": 4,
+    "map": {
+     "U+E101": "frame",
+     "U+E102": "stairs",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   },
+   {
+    "format": 4,
+    "platformID": 3,
+    "platEncID": 1,
+    "language": 0,
+    "nmap": 4,
+    "map": {
+     "U+E101": "frame",
+     "U+E102": "stairs",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   }
+  ],
+  "cmap_union": {
+   "U+E101": [
+    "frame"
+   ],
+   "U+E102": [
+    "stairs"
+   ],
+   "U+E103": [
+    "signA"
+   ],
+   "U+E104": [
+    "signB"
+   ]
+  },
+  "accounting": {
+   "num_glyphs": 5,
+   "maxp_numGlyphs": 5,
+   "order": [
+    ".notdef",
+    "frame",
+    "stairs",
+    "signA",
+    "signB"
+   ],
+   "rows": [
+    {
+     "slot": 0,
+     "glyph": ".notdef",
+     "kind": "simple",
+     "numberOfContours": 3,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": false,
+     "is_notdef": true
+    },
+    {
+     "slot": 1,
+     "glyph": "frame",
+     "kind": "simple",
+     "numberOfContours": 5,
+     "mapped_codepoints": [
+      "U+E101"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 2,
+     "glyph": "stairs",
+     "kind": "simple",
+     "numberOfContours": 1,
+     "mapped_codepoints": [
+      "U+E102"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 3,
+     "glyph": "signA",
+     "kind": "simple",
+     "numberOfContours": 4,
+     "mapped_codepoints": [
+      "U+E103"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 4,
+     "glyph": "signB",
+     "kind": "simple",
+     "numberOfContours": 6,
+     "mapped_codepoints": [
+      "U+E104"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    }
+   ],
+   "cmap_targets": [
+    "frame",
+    "signA",
+    "signB",
+    "stairs"
+   ],
+   "component_closure": [],
+   "all_slots_counted": true
+  },
+  "glyphs": {
+   ".notdef": {
+    "advance": 1000,
+    "lsb": 260,
+    "kind": "simple",
+    "numberOfContours": 3,
+    "n_points": 9,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        260,
+        230
+       ],
+       [
+        500,
+        735
+       ],
+       [
+        740,
+        230
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -121200.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        420,
+        328
+       ],
+       [
+        580,
+        328
+       ],
+       [
+        500,
+        514
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": 14880.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        430,
+        125
+       ],
+       [
+        570,
+        125
+       ],
+       [
+        500,
+        70
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3850.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     260,
+     70,
+     740,
+     735
+    ]
+   },
+   "frame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 5,
+    "n_points": 25,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        120
+       ],
+       [
+        805,
+        190
+       ],
+       [
+        858,
+        120
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        260
+       ],
+       [
+        805,
+        330
+       ],
+       [
+        858,
+        260
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        400
+       ],
+       [
+        805,
+        470
+       ],
+       [
+        858,
+        400
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     858,
+     623
+    ]
+   },
+   "stairs": {
+    "advance": 1000,
+    "lsb": 190,
+    "kind": "simple",
+    "numberOfContours": 1,
+    "n_points": 12,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        190,
+        511
+       ],
+       [
+        371,
+        511
+       ],
+       [
+        446,
+        404
+       ],
+       [
+        595,
+        372
+       ],
+       [
+        652,
+        245
+       ],
+       [
+        766,
+        178
+       ],
+       [
+        764,
+        0
+       ],
+       [
+        583,
+        0
+       ],
+       [
+        402,
+        -1
+       ],
+       [
+        221,
+        -1
+       ],
+       [
+        190,
+        149
+       ],
+       [
+        190,
+        330
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 12,
+      "signed_area": -224110.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     190,
+     -1,
+     766,
+     511
+    ]
+   },
+   "signA": {
+    "advance": 2680,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 4,
+    "n_points": 32,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        1045,
+        503
+       ],
+       [
+        1045,
+        334
+       ],
+       [
+        1044,
+        165
+       ],
+       [
+        1169,
+        120
+       ],
+       [
+        1338,
+        120
+       ],
+       [
+        1339,
+        289
+       ],
+       [
+        1339,
+        458
+       ],
+       [
+        1214,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        1045,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        911,
+        623
+       ],
+       [
+        1215,
+        623
+       ],
+       [
+        1506,
+        609
+       ],
+       [
+        1506,
+        304
+       ],
+       [
+        1506,
+        -1
+       ],
+       [
+        1201,
+        0
+       ],
+       [
+        910,
+        14
+       ],
+       [
+        910,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     1506,
+     623
+    ]
+   },
+   "signB": {
+    "advance": 2680,
+    "lsb": 180,
+    "kind": "simple",
+    "numberOfContours": 6,
+    "n_points": 48,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        315,
+        503
+       ],
+       [
+        315,
+        334
+       ],
+       [
+        314,
+        165
+       ],
+       [
+        439,
+        120
+       ],
+       [
+        608,
+        120
+       ],
+       [
+        609,
+        289
+       ],
+       [
+        609,
+        458
+       ],
+       [
+        484,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        315,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        181,
+        623
+       ],
+       [
+        485,
+        623
+       ],
+       [
+        776,
+        609
+       ],
+       [
+        776,
+        304
+       ],
+       [
+        776,
+        -1
+       ],
+       [
+        471,
+        0
+       ],
+       [
+        180,
+        14
+       ],
+       [
+        180,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        1225,
+        503
+       ],
+       [
+        1225,
+        334
+       ],
+       [
+        1224,
+        165
+       ],
+       [
+        1349,
+        120
+       ],
+       [
+        1518,
+        120
+       ],
+       [
+        1519,
+        289
+       ],
+       [
+        1519,
+        458
+       ],
+       [
+        1394,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        1225,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        1091,
+        623
+       ],
+       [
+        1395,
+        623
+       ],
+       [
+        1686,
+        609
+       ],
+       [
+        1686,
+        304
+       ],
+       [
+        1686,
+        -1
+       ],
+       [
+        1381,
+        0
+       ],
+       [
+        1090,
+        14
+       ],
+       [
+        1090,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        2145,
+        503
+       ],
+       [
+        2145,
+        334
+       ],
+       [
+        2144,
+        165
+       ],
+       [
+        2269,
+        120
+       ],
+       [
+        2438,
+        120
+       ],
+       [
+        2439,
+        289
+       ],
+       [
+        2439,
+        458
+       ],
+       [
+        2314,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        2145,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        2011,
+        623
+       ],
+       [
+        2315,
+        623
+       ],
+       [
+        2606,
+        609
+       ],
+       [
+        2606,
+        304
+       ],
+       [
+        2606,
+        -1
+       ],
+       [
+        2301,
+        0
+       ],
+       [
+        2010,
+        14
+       ],
+       [
+        2010,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     180,
+     -1,
+     2606,
+     623
+    ]
+   }
+  },
+  "weight_audit": [
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signA"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signB"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 22,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signA"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signB"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 61,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signA"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 1,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "signB"
+    ]
+   }
+  ]
+ },
+ "machine-54.ttf": {
+  "file": "machine-54.ttf",
+  "path": "/workspace/data/subset-native-inputs/machine-54.ttf",
+  "sha256": "659e16b7b65e3a9b0ebbf9aa96562cd6a7a204ceb5be387f7a84dbc7c3f781d2",
+  "bytes": 1412,
+  "tables": [
+   "GlyphOrder",
+   "OS/2",
+   "cmap",
+   "fvar",
+   "glyf",
+   "gvar",
+   "head",
+   "hhea",
+   "hmtx",
+   "loca",
+   "maxp",
+   "name",
+   "post"
+  ],
+  "unitsPerEm": 1000,
+  "indexToLocFormat": 0,
+  "numberOfHMetrics": 5,
+  "fvar": {
+   "axes": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 1000.0
+    }
+   ],
+   "instances": []
+  },
+  "gvar": {
+   ".notdef": [],
+   "frame": [],
+   "stairs": [
+    {
+     "axes": {
+      "wght": [
+       0.0,
+       1.0,
+       1.0
+      ]
+     },
+     "n_deltas": 16
+    }
+   ],
+   "shopSharedFrame": [],
+   "signA": [],
+   "signB": []
+  },
+  "cmap_tables": [
+   {
+    "format": 4,
+    "platformID": 0,
+    "platEncID": 3,
+    "language": 0,
+    "nmap": 4,
+    "map": {
+     "U+E101": "frame",
+     "U+E102": "stairs",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   },
+   {
+    "format": 4,
+    "platformID": 3,
+    "platEncID": 1,
+    "language": 0,
+    "nmap": 4,
+    "map": {
+     "U+E101": "frame",
+     "U+E102": "stairs",
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   }
+  ],
+  "cmap_union": {
+   "U+E101": [
+    "frame"
+   ],
+   "U+E102": [
+    "stairs"
+   ],
+   "U+E103": [
+    "signA"
+   ],
+   "U+E104": [
+    "signB"
+   ]
+  },
+  "accounting": {
+   "num_glyphs": 6,
+   "maxp_numGlyphs": 6,
+   "order": [
+    ".notdef",
+    "frame",
+    "stairs",
+    "shopSharedFrame",
+    "signA",
+    "signB"
+   ],
+   "rows": [
+    {
+     "slot": 0,
+     "glyph": ".notdef",
+     "kind": "simple",
+     "numberOfContours": 3,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": false,
+     "is_notdef": true
+    },
+    {
+     "slot": 1,
+     "glyph": "frame",
+     "kind": "simple",
+     "numberOfContours": 5,
+     "mapped_codepoints": [
+      "U+E101"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 2,
+     "glyph": "stairs",
+     "kind": "simple",
+     "numberOfContours": 1,
+     "mapped_codepoints": [
+      "U+E102"
+     ],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 3,
+     "glyph": "shopSharedFrame",
+     "kind": "simple",
+     "numberOfContours": 2,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 4,
+     "glyph": "signA",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E103"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 5,
+     "glyph": "signB",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E104"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    }
+   ],
+   "cmap_targets": [
+    "frame",
+    "signA",
+    "signB",
+    "stairs"
+   ],
+   "component_closure": [
+    "shopSharedFrame"
+   ],
+   "all_slots_counted": false
+  },
+  "glyphs": {
+   ".notdef": {
+    "advance": 1000,
+    "lsb": 260,
+    "kind": "simple",
+    "numberOfContours": 3,
+    "n_points": 9,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        260,
+        230
+       ],
+       [
+        500,
+        735
+       ],
+       [
+        740,
+        230
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -121200.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        420,
+        328
+       ],
+       [
+        580,
+        328
+       ],
+       [
+        500,
+        514
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": 14880.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        430,
+        125
+       ],
+       [
+        570,
+        125
+       ],
+       [
+        500,
+        70
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3850.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     260,
+     70,
+     740,
+     735
+    ]
+   },
+   "frame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 5,
+    "n_points": 25,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        120
+       ],
+       [
+        805,
+        190
+       ],
+       [
+        858,
+        120
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        260
+       ],
+       [
+        805,
+        330
+       ],
+       [
+        858,
+        260
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        745,
+        400
+       ],
+       [
+        805,
+        470
+       ],
+       [
+        858,
+        400
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3955.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     858,
+     623
+    ]
+   },
+   "stairs": {
+    "advance": 1000,
+    "lsb": 190,
+    "kind": "simple",
+    "numberOfContours": 1,
+    "n_points": 12,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        190,
+        511
+       ],
+       [
+        371,
+        511
+       ],
+       [
+        446,
+        404
+       ],
+       [
+        595,
+        372
+       ],
+       [
+        652,
+        245
+       ],
+       [
+        766,
+        178
+       ],
+       [
+        764,
+        0
+       ],
+       [
+        583,
+        0
+       ],
+       [
+        402,
+        -1
+       ],
+       [
+        221,
+        -1
+       ],
+       [
+        190,
+        149
+       ],
+       [
+        190,
+        330
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 12,
+      "signed_area": -224110.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     190,
+     -1,
+     766,
+     511
+    ]
+   },
+   "shopSharedFrame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 2,
+    "n_points": 16,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "signA": {
+    "advance": 2680,
+    "lsb": 170,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "tx": 0,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       740.0,
+       0.0
+      ],
+      "tx": 740,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     1506,
+     623
+    ]
+   },
+   "signB": {
+    "advance": 2680,
+    "lsb": 180,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       10.0,
+       0.0
+      ],
+      "tx": 10,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       920.0,
+       0.0
+      ],
+      "tx": 920,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 2,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1840.0,
+       0.0
+      ],
+      "tx": 1840,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     180,
+     -1,
+     2606,
+     623
+    ]
+   }
+  },
+  "weight_audit": [
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 100,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 425,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 22,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57601,
+    "char": "U+E101",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 5,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57602,
+    "char": "U+E102",
+    "weight": 1000,
+    "advance": 1000,
+    "n_frames": 1,
+    "n_rings_total": 1,
+    "max_coord_delta_vs_100": 61,
+    "frame_leaves": [
+     "stairs"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   }
+  ]
+ },
+ "machine-61.ttf": {
+  "file": "machine-61.ttf",
+  "path": "/workspace/data/subset-native-inputs/machine-61.ttf",
+  "sha256": "d891740d424e9fbaec9b14d789bb7f3b94e14a1c830863fb75ac40e240d86f39",
+  "bytes": 1216,
+  "tables": [
+   "GlyphOrder",
+   "OS/2",
+   "cmap",
+   "fvar",
+   "glyf",
+   "gvar",
+   "head",
+   "hhea",
+   "hmtx",
+   "loca",
+   "maxp",
+   "name",
+   "post"
+  ],
+  "unitsPerEm": 1000,
+  "indexToLocFormat": 0,
+  "numberOfHMetrics": 4,
+  "fvar": {
+   "axes": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 1000.0
+    }
+   ],
+   "instances": []
+  },
+  "gvar": {
+   ".notdef": [],
+   "frame": [],
+   "shopSharedFrame": [],
+   "signA": [],
+   "signB": []
+  },
+  "cmap_tables": [
+   {
+    "format": 4,
+    "platformID": 0,
+    "platEncID": 3,
+    "language": 0,
+    "nmap": 2,
+    "map": {
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   },
+   {
+    "format": 4,
+    "platformID": 3,
+    "platEncID": 1,
+    "language": 0,
+    "nmap": 2,
+    "map": {
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   }
+  ],
+  "cmap_union": {
+   "U+E103": [
+    "signA"
+   ],
+   "U+E104": [
+    "signB"
+   ]
+  },
+  "accounting": {
+   "num_glyphs": 5,
+   "maxp_numGlyphs": 5,
+   "order": [
+    ".notdef",
+    "frame",
+    "shopSharedFrame",
+    "signA",
+    "signB"
+   ],
+   "rows": [
+    {
+     "slot": 0,
+     "glyph": ".notdef",
+     "kind": "simple",
+     "numberOfContours": 3,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": false,
+     "is_notdef": true
+    },
+    {
+     "slot": 1,
+     "glyph": "frame",
+     "kind": "simple",
+     "numberOfContours": 2,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 2,
+     "glyph": "shopSharedFrame",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [],
+     "component_edges": [
+      "frame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 3,
+     "glyph": "signA",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E103"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 4,
+     "glyph": "signB",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E104"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    }
+   ],
+   "cmap_targets": [
+    "signA",
+    "signB"
+   ],
+   "component_closure": [
+    "frame",
+    "shopSharedFrame"
+   ],
+   "all_slots_counted": true
+  },
+  "glyphs": {
+   ".notdef": {
+    "advance": 1000,
+    "lsb": 260,
+    "kind": "simple",
+    "numberOfContours": 3,
+    "n_points": 9,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        260,
+        230
+       ],
+       [
+        500,
+        735
+       ],
+       [
+        740,
+        230
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -121200.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        420,
+        328
+       ],
+       [
+        580,
+        328
+       ],
+       [
+        500,
+        514
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": 14880.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        430,
+        125
+       ],
+       [
+        570,
+        125
+       ],
+       [
+        500,
+        70
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3850.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     260,
+     70,
+     740,
+     735
+    ]
+   },
+   "frame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 2,
+    "n_points": 16,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "shopSharedFrame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "frame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "tx": 0,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "signA": {
+    "advance": 2680,
+    "lsb": 170,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "tx": 0,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       740.0,
+       0.0
+      ],
+      "tx": 740,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     1506,
+     623
+    ]
+   },
+   "signB": {
+    "advance": 2680,
+    "lsb": 180,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       10.0,
+       0.0
+      ],
+      "tx": 10,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       920.0,
+       0.0
+      ],
+      "tx": 920,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 2,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1840.0,
+       0.0
+      ],
+      "tx": 1840,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     180,
+     -1,
+     2606,
+     623
+    ]
+   }
+  },
+  "weight_audit": [
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame",
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame",
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame",
+     "frame"
+    ]
+   }
+  ]
+ },
+ "machine-66.ttf": {
+  "file": "machine-66.ttf",
+  "path": "/workspace/data/subset-native-inputs/machine-66.ttf",
+  "sha256": "7a0d53bf81f4f2c5d2c6f530373eae5cd325f4655f1c8ca8dd5eb3c02a5c12e0",
+  "bytes": 1268,
+  "tables": [
+   "GlyphOrder",
+   "OS/2",
+   "cmap",
+   "fvar",
+   "glyf",
+   "gvar",
+   "head",
+   "hhea",
+   "hmtx",
+   "loca",
+   "maxp",
+   "name",
+   "post"
+  ],
+  "unitsPerEm": 1000,
+  "indexToLocFormat": 0,
+  "numberOfHMetrics": 4,
+  "fvar": {
+   "axes": [
+    {
+     "tag": "wght",
+     "min": 100.0,
+     "default": 100.0,
+     "max": 1000.0
+    }
+   ],
+   "instances": []
+  },
+  "gvar": {
+   ".notdef": [],
+   "frame": [],
+   "shopSharedFrame": [],
+   "signA": [],
+   "signB": []
+  },
+  "cmap_tables": [
+   {
+    "format": 4,
+    "platformID": 0,
+    "platEncID": 3,
+    "language": 0,
+    "nmap": 2,
+    "map": {
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   },
+   {
+    "format": 4,
+    "platformID": 3,
+    "platEncID": 1,
+    "language": 0,
+    "nmap": 2,
+    "map": {
+     "U+E103": "signA",
+     "U+E104": "signB"
+    }
+   }
+  ],
+  "cmap_union": {
+   "U+E103": [
+    "signA"
+   ],
+   "U+E104": [
+    "signB"
+   ]
+  },
+  "accounting": {
+   "num_glyphs": 5,
+   "maxp_numGlyphs": 5,
+   "order": [
+    ".notdef",
+    "frame",
+    "shopSharedFrame",
+    "signA",
+    "signB"
+   ],
+   "rows": [
+    {
+     "slot": 0,
+     "glyph": ".notdef",
+     "kind": "simple",
+     "numberOfContours": 3,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": false,
+     "is_notdef": true
+    },
+    {
+     "slot": 1,
+     "glyph": "frame",
+     "kind": "simple",
+     "numberOfContours": 2,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 2,
+     "glyph": "shopSharedFrame",
+     "kind": "simple",
+     "numberOfContours": 2,
+     "mapped_codepoints": [],
+     "component_edges": [],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 3,
+     "glyph": "signA",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E103"
+     ],
+     "component_edges": [
+      "shopSharedFrame",
+      "shopSharedFrame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    },
+    {
+     "slot": 4,
+     "glyph": "signB",
+     "kind": "composite",
+     "numberOfContours": -1,
+     "mapped_codepoints": [
+      "U+E104"
+     ],
+     "component_edges": [
+      "frame",
+      "frame",
+      "frame"
+     ],
+     "reachable_from_cmap": true,
+     "is_notdef": false
+    }
+   ],
+   "cmap_targets": [
+    "signA",
+    "signB"
+   ],
+   "component_closure": [
+    "frame",
+    "shopSharedFrame"
+   ],
+   "all_slots_counted": true
+  },
+  "glyphs": {
+   ".notdef": {
+    "advance": 1000,
+    "lsb": 260,
+    "kind": "simple",
+    "numberOfContours": 3,
+    "n_points": 9,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        260,
+        230
+       ],
+       [
+        500,
+        735
+       ],
+       [
+        740,
+        230
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -121200.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        420,
+        328
+       ],
+       [
+        580,
+        328
+       ],
+       [
+        500,
+        514
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": 14880.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": []
+     },
+     {
+      "points": [
+       [
+        430,
+        125
+       ],
+       [
+        570,
+        125
+       ],
+       [
+        500,
+        70
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true
+      ],
+      "n_points": 3,
+      "signed_area": -3850.0,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     260,
+     70,
+     740,
+     735
+    ]
+   },
+   "frame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 2,
+    "n_points": 16,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "shopSharedFrame": {
+    "advance": 1000,
+    "lsb": 170,
+    "kind": "simple",
+    "numberOfContours": 2,
+    "n_points": 16,
+    "all_on_curve": true,
+    "rings": [
+     {
+      "points": [
+       [
+        305,
+        503
+       ],
+       [
+        305,
+        334
+       ],
+       [
+        304,
+        165
+       ],
+       [
+        429,
+        120
+       ],
+       [
+        598,
+        120
+       ],
+       [
+        599,
+        289
+       ],
+       [
+        599,
+        458
+       ],
+       [
+        474,
+        502
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": 106875.0,
+      "orientation": "CCW_positive",
+      "overlap_flag_points": [
+       [
+        305,
+        503
+       ]
+      ]
+     },
+     {
+      "points": [
+       [
+        171,
+        623
+       ],
+       [
+        475,
+        623
+       ],
+       [
+        766,
+        609
+       ],
+       [
+        766,
+        304
+       ],
+       [
+        766,
+        -1
+       ],
+       [
+        461,
+        0
+       ],
+       [
+        170,
+        14
+       ],
+       [
+        170,
+        319
+       ]
+      ],
+      "on_curve": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "n_points": 8,
+      "signed_area": -367234.5,
+      "orientation": "CW_negative",
+      "overlap_flag_points": []
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     766,
+     623
+    ]
+   },
+   "signA": {
+    "advance": 2680,
+    "lsb": 170,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "tx": 0,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "shopSharedFrame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       740.0,
+       0.0
+      ],
+      "tx": 740,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     170,
+     -1,
+     1506,
+     623
+    ]
+   },
+   "signB": {
+    "advance": 2680,
+    "lsb": 180,
+    "kind": "composite",
+    "components": [
+     {
+      "index": 0,
+      "child": "frame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       10.0,
+       0.0
+      ],
+      "tx": 10,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 1,
+      "child": "frame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       920.0,
+       0.0
+      ],
+      "tx": 920,
+      "ty": 0,
+      "persistent_flags": 4
+     },
+     {
+      "index": 2,
+      "child": "frame",
+      "matrix": [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1840.0,
+       0.0
+      ],
+      "tx": 1840,
+      "ty": 0,
+      "persistent_flags": 4
+     }
+    ],
+    "bbox": [
+     180,
+     -1,
+     2606,
+     623
+    ]
+   }
+  },
+  "weight_audit": [
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 100,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame",
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 425,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame",
+     "frame"
+    ]
+   },
+   {
+    "codepoint": 57603,
+    "char": "U+E103",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 2,
+    "n_rings_total": 4,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "shopSharedFrame",
+     "shopSharedFrame"
+    ]
+   },
+   {
+    "codepoint": 57604,
+    "char": "U+E104",
+    "weight": 1000,
+    "advance": 2680,
+    "n_frames": 3,
+    "n_rings_total": 6,
+    "max_coord_delta_vs_100": 0.0,
+    "frame_leaves": [
+     "frame",
+     "frame",
+     "frame"
+    ]
+   }
+  ]
+ }
+}

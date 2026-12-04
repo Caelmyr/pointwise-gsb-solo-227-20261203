@@ -1,0 +1,38 @@
+﻿file,slot,glyph,kind,numberOfContours,mapped_codepoints,direct_component_children,reachable_from_cmap_target,machine_slot_budget_5
+factory-13.ttf,0,.notdef,simple,3,,,no (.notdef/fallback),OVER 5 SLOTS
+factory-13.ttf,1,frame,simple,5,U+E101,,yes,OVER 5 SLOTS
+factory-13.ttf,2,stairs,simple,1,U+E102,,yes,OVER 5 SLOTS
+factory-13.ttf,3,shopSharedFrame,simple,2,U+E105,,yes,OVER 5 SLOTS
+factory-13.ttf,4,signA,composite,-1,U+E103,shopSharedFrame;shopSharedFrame,yes,OVER 5 SLOTS
+factory-13.ttf,5,signB,composite,-1,U+E104,shopSharedFrame;shopSharedFrame;shopSharedFrame,yes,OVER 5 SLOTS
+machine-41.ttf,0,.notdef,simple,3,,,no (.notdef/fallback),within
+machine-41.ttf,1,frame,simple,5,U+E101,,yes,within
+machine-41.ttf,2,shopSharedFrame,simple,2,,,yes,within
+machine-41.ttf,3,signA,composite,-1,U+E103,shopSharedFrame;shopSharedFrame,yes,within
+machine-41.ttf,4,signB,composite,-1,U+E104,shopSharedFrame;shopSharedFrame;shopSharedFrame,yes,within
+machine-46.ttf,0,.notdef,simple,3,,,no (.notdef/fallback),within
+machine-46.ttf,1,frame,simple,5,U+E101,,yes,within
+machine-46.ttf,2,shopSharedFrame,simple,2,,,yes,within
+machine-46.ttf,3,signA,composite,-1,U+E103,shopSharedFrame;shopSharedFrame,yes,within
+machine-46.ttf,4,signB,simple,6,U+E104,,yes,within
+machine-51.ttf,0,.notdef,simple,3,,,no (.notdef/fallback),within
+machine-51.ttf,1,frame,simple,5,U+E101,,yes,within
+machine-51.ttf,2,stairs,simple,1,U+E102,,yes,within
+machine-51.ttf,3,signA,simple,4,U+E103,,yes,within
+machine-51.ttf,4,signB,simple,6,U+E104,,yes,within
+machine-54.ttf,0,.notdef,simple,3,,,no (.notdef/fallback),OVER 5 SLOTS
+machine-54.ttf,1,frame,simple,5,U+E101,,yes,OVER 5 SLOTS
+machine-54.ttf,2,stairs,simple,1,U+E102,,yes,OVER 5 SLOTS
+machine-54.ttf,3,shopSharedFrame,simple,2,,,yes,OVER 5 SLOTS
+machine-54.ttf,4,signA,composite,-1,U+E103,shopSharedFrame;shopSharedFrame,yes,OVER 5 SLOTS
+machine-54.ttf,5,signB,composite,-1,U+E104,shopSharedFrame;shopSharedFrame;shopSharedFrame,yes,OVER 5 SLOTS
+machine-61.ttf,0,.notdef,simple,3,,,no (.notdef/fallback),within
+machine-61.ttf,1,frame,simple,2,,,yes,within
+machine-61.ttf,2,shopSharedFrame,composite,-1,,frame,yes,within
+machine-61.ttf,3,signA,composite,-1,U+E103,shopSharedFrame;shopSharedFrame,yes,within
+machine-61.ttf,4,signB,composite,-1,U+E104,shopSharedFrame;shopSharedFrame;shopSharedFrame,yes,within
+machine-66.ttf,0,.notdef,simple,3,,,no (.notdef/fallback),within
+machine-66.ttf,1,frame,simple,2,,,yes,within
+machine-66.ttf,2,shopSharedFrame,simple,2,,,yes,within
+machine-66.ttf,3,signA,composite,-1,U+E103,shopSharedFrame;shopSharedFrame,yes,within
+machine-66.ttf,4,signB,composite,-1,U+E104,frame;frame;frame,yes,within

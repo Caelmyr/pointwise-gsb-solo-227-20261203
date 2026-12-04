@@ -1,0 +1,252 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "A exists and is sfnt TTF",
+   "pass": true,
+   "detail": "/workspace/work/out/fonts/factory13-order-common-edit-E101-E103-E104.ttf"
+  },
+  {
+   "check": "A slot count == 5 (budget)",
+   "pass": true,
+   "detail": "['.notdef', 'frame', 'shopSharedFrame', 'signA', 'signB']"
+  },
+  {
+   "check": "A glyph order",
+   "pass": true,
+   "detail": "['.notdef', 'frame', 'shopSharedFrame', 'signA', 'signB']"
+  },
+  {
+   "check": "A cmap subtable p0/e3 fmt4 has exactly E101/E103/E104",
+   "pass": true,
+   "detail": "{\"U+E101\": \"frame\", \"U+E103\": \"signA\", \"U+E104\": \"signB\"}"
+  },
+  {
+   "check": "A cmap subtable p3/e1 fmt4 has exactly E101/E103/E104",
+   "pass": true,
+   "detail": "{\"U+E101\": \"frame\", \"U+E103\": \"signA\", \"U+E104\": \"signB\"}"
+  },
+  {
+   "check": "A no U+E105 or any other mapping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A cmap targets resolve",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A preserves glyph .notdef exactly vs factory",
+   "pass": true,
+   "detail": "factory adv=1000 A adv=1000"
+  },
+  {
+   "check": "A preserves glyph frame exactly vs factory",
+   "pass": true,
+   "detail": "factory adv=1000 A adv=1000"
+  },
+  {
+   "check": "A preserves glyph shopSharedFrame exactly vs factory",
+   "pass": true,
+   "detail": "factory adv=1000 A adv=1000"
+  },
+  {
+   "check": "A preserves glyph signA exactly vs factory",
+   "pass": true,
+   "detail": "factory adv=2680 A adv=2680"
+  },
+  {
+   "check": "A preserves glyph signB exactly vs factory",
+   "pass": true,
+   "detail": "factory adv=2680 A adv=2680"
+  },
+  {
+   "check": "A keeps wght axis 100/100/1000",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A retains gvar table",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A signA references shopSharedFrame x2",
+   "pass": true,
+   "detail": "{'signA': ['shopSharedFrame', 'shopSharedFrame'], 'signB': ['shopSharedFrame', 'shopSharedFrame', 'shopSharedFrame']}"
+  },
+  {
+   "check": "A signB references shopSharedFrame x3",
+   "pass": true,
+   "detail": "{'signA': ['shopSharedFrame', 'shopSharedFrame'], 'signB': ['shopSharedFrame', 'shopSharedFrame', 'shopSharedFrame']}"
+  },
+  {
+   "check": "A U+E101 w=100 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 1000 vs 1000, frames 1"
+  },
+  {
+   "check": "A U+E101 w=425 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 1000 vs 1000, frames 1"
+  },
+  {
+   "check": "A U+E101 w=1000 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 1000 vs 1000, frames 1"
+  },
+  {
+   "check": "A U+E103 w=100 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 2680 vs 2680, frames 2"
+  },
+  {
+   "check": "A U+E103 w=425 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 2680 vs 2680, frames 2"
+  },
+  {
+   "check": "A U+E103 w=1000 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 2680 vs 2680, frames 2"
+  },
+  {
+   "check": "A U+E104 w=100 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 2680 vs 2680, frames 3"
+  },
+  {
+   "check": "A U+E104 w=425 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 2680 vs 2680, frames 3"
+  },
+  {
+   "check": "A U+E104 w=1000 expanded outlines+flags == factory",
+   "pass": true,
+   "detail": "adv 2680 vs 2680, frames 3"
+  },
+  {
+   "check": "B exists and is sfnt TTF",
+   "pass": true,
+   "detail": "/workspace/work/out/fonts/factory13-order-more-codes-E101-E102-E103-E104-baked.ttf"
+  },
+  {
+   "check": "B slot count == 5",
+   "pass": true,
+   "detail": "['.notdef', 'frame', 'stairs', 'signA', 'signB']"
+  },
+  {
+   "check": "B glyph order",
+   "pass": true,
+   "detail": "['.notdef', 'frame', 'stairs', 'signA', 'signB']"
+  },
+  {
+   "check": "B cmap exactly E101-E104",
+   "pass": true,
+   "detail": "{\"U+E101\": \"frame\", \"U+E102\": \"stairs\", \"U+E103\": \"signA\", \"U+E104\": \"signB\"}"
+  },
+  {
+   "check": "B cmap p0/e3 no E105",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B cmap p3/e1 no E105",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B preserves .notdef exactly vs factory",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B preserves frame exactly vs factory",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B preserves stairs exactly vs factory",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B U+E103 baked print == factory composite print (flattened rings)",
+   "pass": true,
+   "detail": "all rings/flags equal within tolerance; leaf=signA rings=4 vs factory frames=2"
+  },
+  {
+   "check": "B U+E104 baked print == factory composite print (flattened rings)",
+   "pass": true,
+   "detail": "all rings/flags equal within tolerance; leaf=signB rings=6 vs factory frames=3"
+  },
+  {
+   "check": "B baked signA fingerprint == machine-51 signA",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B baked signB fingerprint == machine-51 signB",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B .notdef fingerprint == machine-51 .notdef",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B frame fingerprint == machine-51 frame",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B stairs fingerprint == machine-51 stairs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B stairs w425 variation delta 22",
+   "pass": true,
+   "detail": "22"
+  },
+  {
+   "check": "B stairs w1000 variation delta 61",
+   "pass": true,
+   "detail": "61"
+  },
+  {
+   "check": "B has no component edges (fully baked)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "LetterBench fontio.face_info accepts A",
+   "pass": true,
+   "detail": "{\"sha256\": \"7e7e50d4436d86030daa7b9a603ebd25a9edbbbd3890138f8279a9448d6a6c10\", \"font_name\": \"LetterBench Teaching Shapes\", \"units\": 1000, \"axis\": {\"tag\": \"wght\", \"min\": 100.0, \"default\": 100.0, \"max\": 1000.0}, \"glyphs\": [{\"name\": \"frame\", \"codepoint\": 57601}, {\"name\": \"signA\", \"codepoint\": 57603}, {\"name\": \"signB\", \"codepoint\": 57604}], \"has_variation\": true, \"bytes\": 1312}"
+  },
+  {
+   "check": "LetterBench fontio.face_info accepts B",
+   "pass": true,
+   "detail": "{\"sha256\": \"b424999740960969f176c12c84237d9feffea4fc5ef8275d46dbd8bf76c08f56\", \"font_name\": \"LetterBench Teaching Shapes\", \"units\": 1000, \"axis\": {\"tag\": \"wght\", \"min\": 100.0, \"default\": 100.0, \"max\": 1000.0}, \"glyphs\": [{\"name\": \"frame\", \"codepoint\": 57601}, {\"name\": \"stairs\", \"codepoint\": 57602}, {\"name\": \"signA\", \"codepoint\": 57603}, {\"name\": \"signB\", \"codepoint\": 57604}], \"has_variation\": true, \"bytes\": 1788}"
+  },
+  {
+   "check": "LetterBench glyph_at A U+E103 @425 returns contours",
+   "pass": true,
+   "detail": "contours=4 advance=2680"
+  },
+  {
+   "check": "LetterBench glyph_at A U+E104 @425 returns contours",
+   "pass": true,
+   "detail": "contours=6 advance=2680"
+  },
+  {
+   "check": "LetterBench glyph_at A U+E105 rejected",
+   "pass": true,
+   "detail": "The font has no outline for that requested character."
+  }
+ ],
+ "A_sha256": "7e7e50d4436d86030daa7b9a603ebd25a9edbbbd3890138f8279a9448d6a6c10",
+ "B_sha256": "b424999740960969f176c12c84237d9feffea4fc5ef8275d46dbd8bf76c08f56"
+}

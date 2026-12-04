@@ -1,0 +1,16 @@
+LetterBench workbench (local, this session)
+Base: http://127.0.0.1:20630
+Health: http://127.0.0.1:20630/healthz
+Project id: 6c5deaa2b04346fdb256950fdf380363
+Project case API: http://127.0.0.1:20630/api/letters/6c5deaa2b04346fdb256950fdf380363
+Adopted face id: 495e5cfd11574188a274e92a7163c3fc
+Download actual issued TTF: http://127.0.0.1:20630/api/letters/6c5deaa2b04346fdb256950fdf380363/faces/495e5cfd11574188a274e92a7163c3fc/file.ttf
+Face info: http://127.0.0.1:20630/api/letters/6c5deaa2b04346fdb256950fdf380363/faces/495e5cfd11574188a274e92a7163c3fc/face-info
+Font proof UI: open http://127.0.0.1:20630/ -> select project "标牌机首单 factory-13 · 工卡 gsb_solo_227_6" -> Font proof -> select face "标牌机首单 factory-13 保共同编辑 A..."
+Receipt machine-61 id: 6d8bb8ebcd664886a421361526226be9
+Receipt machine-66 id: 2788a53b24e4483d866c8f0513c40e2e
+Store data dir: /workspace/.data (sqlite letter.sqlite3 + content-addressed blobs source/<sha256>)
+
+Alternative face B (NOT the signed first order; more-codes baked adoption):
+B face id: a8a036d96fa34a8b929d6dfccc2c4aa5
+B download: http://127.0.0.1:20630/api/letters/6c5deaa2b04346fdb256950fdf380363/faces/a8a036d96fa34a8b929d6dfccc2c4aa5/file.ttf

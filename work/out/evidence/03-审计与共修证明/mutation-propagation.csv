@@ -1,0 +1,36 @@
+﻿case,relation,mutated_glyph,mutated_point_index,mutated_point_old_xy,mutation_delta,codepoint,ink_frame_ordinal,top_glyph,leaf_source,placement_xy,dependency_path,changed_points_in_frame,max_dx,max_dy,follows_mutation,raster_diff_pixels
+A-adopted-common-edit,adopted: signs -> live shared source S,shopSharedFrame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"0,0","signA <- signA#0->shopSharedFrame@(0,0) <- shopSharedFrame",1,40.0,0,True,306
+A-adopted-common-edit,adopted: signs -> live shared source S,shopSharedFrame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"740,0","signA <- signA#1->shopSharedFrame@(740,0) <- shopSharedFrame",1,40.0,0,True,306
+A-adopted-common-edit,adopted: signs -> live shared source S,shopSharedFrame,0,"305,503","+40,+0",U+E104,1,signB,shopSharedFrame,"10,0","signB <- signB#0->shopSharedFrame@(10,0) <- shopSharedFrame",1,40.0,0,True,459
+A-adopted-common-edit,adopted: signs -> live shared source S,shopSharedFrame,0,"305,503","+40,+0",U+E104,1,signB,shopSharedFrame,"920,0","signB <- signB#1->shopSharedFrame@(920,0) <- shopSharedFrame",1,40.0,0,True,459
+A-adopted-common-edit,adopted: signs -> live shared source S,shopSharedFrame,0,"305,503","+40,+0",U+E104,1,signB,shopSharedFrame,"1840,0","signB <- signB#2->shopSharedFrame@(1840,0) <- shopSharedFrame",1,40.0,0,True,459
+machine-61-good-return,good return: signs -> shopSharedFrame(comp) -> frame(simple),frame,0,"305,503","+40,+0",U+E103,1,signA,frame,"0,0","signA <- signA#0->shopSharedFrame@(0,0) <- shopSharedFrame#0->frame@(0,0) <- frame",1,40.0,0,True,306
+machine-61-good-return,good return: signs -> shopSharedFrame(comp) -> frame(simple),frame,0,"305,503","+40,+0",U+E103,1,signA,frame,"0,0","signA <- signA#1->shopSharedFrame@(740,0) <- shopSharedFrame#0->frame@(0,0) <- frame",1,40.0,0,True,306
+machine-61-good-return,good return: signs -> shopSharedFrame(comp) -> frame(simple),frame,0,"305,503","+40,+0",U+E104,1,signB,frame,"0,0","signB <- signB#0->shopSharedFrame@(10,0) <- shopSharedFrame#0->frame@(0,0) <- frame",1,40.0,0,True,459
+machine-61-good-return,good return: signs -> shopSharedFrame(comp) -> frame(simple),frame,0,"305,503","+40,+0",U+E104,1,signB,frame,"0,0","signB <- signB#1->shopSharedFrame@(920,0) <- shopSharedFrame#0->frame@(0,0) <- frame",1,40.0,0,True,459
+machine-61-good-return,good return: signs -> shopSharedFrame(comp) -> frame(simple),frame,0,"305,503","+40,+0",U+E104,1,signB,frame,"0,0","signB <- signB#2->shopSharedFrame@(1840,0) <- shopSharedFrame#0->frame@(0,0) <- frame",1,40.0,0,True,459
+machine-66-broken-on-frame,broken return: signB -> frame; signA -> duplicate shopSharedFrame,frame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"0,0","signA <- signA#0->shopSharedFrame@(0,0) <- shopSharedFrame",0,0,0,False,0
+machine-66-broken-on-frame,broken return: signB -> frame; signA -> duplicate shopSharedFrame,frame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"740,0","signA <- signA#1->shopSharedFrame@(740,0) <- shopSharedFrame",0,0,0,False,0
+machine-66-broken-on-frame,broken return: signB -> frame; signA -> duplicate shopSharedFrame,frame,0,"305,503","+40,+0",U+E104,1,signB,frame,"10,0","signB <- signB#0->frame@(10,0) <- frame",1,40.0,0,True,459
+machine-66-broken-on-frame,broken return: signB -> frame; signA -> duplicate shopSharedFrame,frame,0,"305,503","+40,+0",U+E104,1,signB,frame,"920,0","signB <- signB#1->frame@(920,0) <- frame",1,40.0,0,True,459
+machine-66-broken-on-frame,broken return: signB -> frame; signA -> duplicate shopSharedFrame,frame,0,"305,503","+40,+0",U+E104,1,signB,frame,"1840,0","signB <- signB#2->frame@(1840,0) <- frame",1,40.0,0,True,459
+machine-66-broken-on-sharedcopy,broken return converse: signA -> shopSharedFrame copy; signB -> frame,shopSharedFrame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"0,0","signA <- signA#0->shopSharedFrame@(0,0) <- shopSharedFrame",1,40.0,0,True,306
+machine-66-broken-on-sharedcopy,broken return converse: signA -> shopSharedFrame copy; signB -> frame,shopSharedFrame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"740,0","signA <- signA#1->shopSharedFrame@(740,0) <- shopSharedFrame",1,40.0,0,True,306
+machine-66-broken-on-sharedcopy,broken return converse: signA -> shopSharedFrame copy; signB -> frame,shopSharedFrame,0,"305,503","+40,+0",U+E104,1,signB,frame,"10,0","signB <- signB#0->frame@(10,0) <- frame",0,0,0,False,0
+machine-66-broken-on-sharedcopy,broken return converse: signA -> shopSharedFrame copy; signB -> frame,shopSharedFrame,0,"305,503","+40,+0",U+E104,1,signB,frame,"920,0","signB <- signB#1->frame@(920,0) <- frame",0,0,0,False,0
+machine-66-broken-on-sharedcopy,broken return converse: signA -> shopSharedFrame copy; signB -> frame,shopSharedFrame,0,"305,503","+40,+0",U+E104,1,signB,frame,"1840,0","signB <- signB#2->frame@(1840,0) <- frame",0,0,0,False,0
+machine-46-partial,partial: signA composite shares S; signB baked,shopSharedFrame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"0,0","signA <- signA#0->shopSharedFrame@(0,0) <- shopSharedFrame",1,40.0,0,True,306
+machine-46-partial,partial: signA composite shares S; signB baked,shopSharedFrame,0,"305,503","+40,+0",U+E103,1,signA,shopSharedFrame,"740,0","signA <- signA#1->shopSharedFrame@(740,0) <- shopSharedFrame",1,40.0,0,True,306
+machine-46-partial,partial: signA composite shares S; signB baked,shopSharedFrame,0,"305,503","+40,+0",U+E104,1,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+machine-46-partial,partial: signA composite shares S; signB baked,shopSharedFrame,0,"305,503","+40,+0",U+E104,2,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+machine-46-partial,partial: signA composite shares S; signB baked,shopSharedFrame,0,"305,503","+40,+0",U+E104,3,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+machine-51-all-baked,"more-codes exemplar: all frames baked, no shared slot",signA,0,"305,503","+40,+0",U+E103,1,signA,signA,"0,0",signA <- signA,1,40,0,True,153
+machine-51-all-baked,"more-codes exemplar: all frames baked, no shared slot",signA,0,"305,503","+40,+0",U+E103,2,signA,signA,"0,0",signA <- signA,0,0,0,False,153
+machine-51-all-baked,"more-codes exemplar: all frames baked, no shared slot",signA,0,"305,503","+40,+0",U+E104,1,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+machine-51-all-baked,"more-codes exemplar: all frames baked, no shared slot",signA,0,"305,503","+40,+0",U+E104,2,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+machine-51-all-baked,"more-codes exemplar: all frames baked, no shared slot",signA,0,"305,503","+40,+0",U+E104,3,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+B-our-more-codes-baked,our alternative B: all frames baked,signA,0,"305,503","+40,+0",U+E103,1,signA,signA,"0,0",signA <- signA,1,40,0,True,153
+B-our-more-codes-baked,our alternative B: all frames baked,signA,0,"305,503","+40,+0",U+E103,2,signA,signA,"0,0",signA <- signA,0,0,0,False,153
+B-our-more-codes-baked,our alternative B: all frames baked,signA,0,"305,503","+40,+0",U+E104,1,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+B-our-more-codes-baked,our alternative B: all frames baked,signA,0,"305,503","+40,+0",U+E104,2,signB,signB,"0,0",signB <- signB,0,0,0,False,0
+B-our-more-codes-baked,our alternative B: all frames baked,signA,0,"305,503","+40,+0",U+E104,3,signB,signB,"0,0",signB <- signB,0,0,0,False,0

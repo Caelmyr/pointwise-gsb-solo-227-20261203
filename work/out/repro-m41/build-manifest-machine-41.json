@@ -1,0 +1,16 @@
+{
+  "input": "/workspace/data/subset-native-inputs/machine-41.ttf",
+  "input_sha256": "71ba9d9ab8ef3da29a2fb8e2260bcf1463c871033a51e521bc1e58b91c3986fe",
+  "mode": "common",
+  "adopted_common": {
+    "path": "/workspace/work/out/repro-m41/machine-41-common-edit-E101-E103-E104.ttf",
+    "sha256": "7e7e50d4436d86030daa7b9a603ebd25a9edbbbd3890138f8279a9448d6a6c10",
+    "bytes": 1312,
+    "codes": {
+      "U+E101": "frame",
+      "U+E103": "signA",
+      "U+E104": "signB"
+    },
+    "slots": 5
+  }
+}

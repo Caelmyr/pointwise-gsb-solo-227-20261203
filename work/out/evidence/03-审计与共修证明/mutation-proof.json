@@ -1,0 +1,142 @@
+{
+  "A-adopted-common-edit": {
+    "font": "/workspace/work/out/fonts/factory13-order-common-edit-E101-E103-E104.ttf",
+    "mutated": "shopSharedFrame[0]=(305, 503)",
+    "delta": [
+      40,
+      0
+    ],
+    "frames_checked": 5,
+    "frames_following": 5,
+    "all_required_frames_follow": true,
+    "verdicts": [
+      "U+E103 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E103 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E104 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E104 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E104 frame1 via shopSharedFrame FOLLOWS (1 pts)"
+    ],
+    "mutated_copy_sha256": "a9ca7f52499a450e19f4802b3e36c6aa28ceac11ce9fa080d6487fb1412ffabc",
+    "mutated_copy_path": "/workspace/work/out/mutation/mut-A-adopted-common-edit.ttf"
+  },
+  "machine-61-good-return": {
+    "font": "/workspace/data/subset-native-inputs/machine-61.ttf",
+    "mutated": "frame[0]=(305, 503)",
+    "delta": [
+      40,
+      0
+    ],
+    "frames_checked": 5,
+    "frames_following": 5,
+    "all_required_frames_follow": true,
+    "verdicts": [
+      "U+E103 frame1 via frame FOLLOWS (1 pts)",
+      "U+E103 frame1 via frame FOLLOWS (1 pts)",
+      "U+E104 frame1 via frame FOLLOWS (1 pts)",
+      "U+E104 frame1 via frame FOLLOWS (1 pts)",
+      "U+E104 frame1 via frame FOLLOWS (1 pts)"
+    ],
+    "mutated_copy_sha256": "0bac0489d11c7c0769d32bd4439e2d2f9b2041b12604b48b4a63440421ec2ab7",
+    "mutated_copy_path": "/workspace/work/out/mutation/mut-machine-61-good-return.ttf"
+  },
+  "machine-66-broken-on-frame": {
+    "font": "/workspace/data/subset-native-inputs/machine-66.ttf",
+    "mutated": "frame[0]=(305, 503)",
+    "delta": [
+      40,
+      0
+    ],
+    "frames_checked": 5,
+    "frames_following": 3,
+    "all_required_frames_follow": false,
+    "verdicts": [
+      "U+E103 frame1 via shopSharedFrame NO-FOLLOW (0 pts)",
+      "U+E103 frame1 via shopSharedFrame NO-FOLLOW (0 pts)",
+      "U+E104 frame1 via frame FOLLOWS (1 pts)",
+      "U+E104 frame1 via frame FOLLOWS (1 pts)",
+      "U+E104 frame1 via frame FOLLOWS (1 pts)"
+    ],
+    "mutated_copy_sha256": "d82f06e23bde052cbba091b04bcad2a7fb2b8ff53f1b2c7a6061e6e676e92d71",
+    "mutated_copy_path": "/workspace/work/out/mutation/mut-machine-66-broken-on-frame.ttf"
+  },
+  "machine-66-broken-on-sharedcopy": {
+    "font": "/workspace/data/subset-native-inputs/machine-66.ttf",
+    "mutated": "shopSharedFrame[0]=(305, 503)",
+    "delta": [
+      40,
+      0
+    ],
+    "frames_checked": 5,
+    "frames_following": 2,
+    "all_required_frames_follow": false,
+    "verdicts": [
+      "U+E103 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E103 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E104 frame1 via frame NO-FOLLOW (0 pts)",
+      "U+E104 frame1 via frame NO-FOLLOW (0 pts)",
+      "U+E104 frame1 via frame NO-FOLLOW (0 pts)"
+    ],
+    "mutated_copy_sha256": "ba508301306d5c435a4a188c496e74f0e64f1614ba2a4cc277a0ee4fe17de9d1",
+    "mutated_copy_path": "/workspace/work/out/mutation/mut-machine-66-broken-on-sharedcopy.ttf"
+  },
+  "machine-46-partial": {
+    "font": "/workspace/data/subset-native-inputs/machine-46.ttf",
+    "mutated": "shopSharedFrame[0]=(305, 503)",
+    "delta": [
+      40,
+      0
+    ],
+    "frames_checked": 5,
+    "frames_following": 2,
+    "all_required_frames_follow": false,
+    "verdicts": [
+      "U+E103 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E103 frame1 via shopSharedFrame FOLLOWS (1 pts)",
+      "U+E104 frame1 via signB NO-FOLLOW (0 pts)",
+      "U+E104 frame2 via signB NO-FOLLOW (0 pts)",
+      "U+E104 frame3 via signB NO-FOLLOW (0 pts)"
+    ],
+    "mutated_copy_sha256": "6f6732b23a3a3f0d5c9f4e68ad9928d2252cb565cb2ebe9ce8d93a472ea6127e",
+    "mutated_copy_path": "/workspace/work/out/mutation/mut-machine-46-partial.ttf"
+  },
+  "machine-51-all-baked": {
+    "font": "/workspace/data/subset-native-inputs/machine-51.ttf",
+    "mutated": "signA[0]=(305, 503)",
+    "delta": [
+      40,
+      0
+    ],
+    "frames_checked": 5,
+    "frames_following": 1,
+    "all_required_frames_follow": false,
+    "verdicts": [
+      "U+E103 frame1 via signA FOLLOWS (1 pts)",
+      "U+E103 frame2 via signA NO-FOLLOW (0 pts)",
+      "U+E104 frame1 via signB NO-FOLLOW (0 pts)",
+      "U+E104 frame2 via signB NO-FOLLOW (0 pts)",
+      "U+E104 frame3 via signB NO-FOLLOW (0 pts)"
+    ],
+    "mutated_copy_sha256": "bab6a2df48c4c45361d84f7a51a2f4c97b79a8a704ec66c457bd2f87f72b2f9f",
+    "mutated_copy_path": "/workspace/work/out/mutation/mut-machine-51-all-baked.ttf"
+  },
+  "B-our-more-codes-baked": {
+    "font": "/workspace/work/out/fonts/factory13-order-more-codes-E101-E102-E103-E104-baked.ttf",
+    "mutated": "signA[0]=(305, 503)",
+    "delta": [
+      40,
+      0
+    ],
+    "frames_checked": 5,
+    "frames_following": 1,
+    "all_required_frames_follow": false,
+    "verdicts": [
+      "U+E103 frame1 via signA FOLLOWS (1 pts)",
+      "U+E103 frame2 via signA NO-FOLLOW (0 pts)",
+      "U+E104 frame1 via signB NO-FOLLOW (0 pts)",
+      "U+E104 frame2 via signB NO-FOLLOW (0 pts)",
+      "U+E104 frame3 via signB NO-FOLLOW (0 pts)"
+    ],
+    "mutated_copy_sha256": "0df9f4961a4b94a4a48b7202ad2f74b6e2ba2ecbbbf864a2ad903d034b9d0fff",
+    "mutated_copy_path": "/workspace/work/out/mutation/mut-B-our-more-codes-baked.ttf"
+  }
+}

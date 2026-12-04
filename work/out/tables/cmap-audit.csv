@@ -1,0 +1,47 @@
+﻿file,platformID,platEncID,cmap_format,codepoint_dec,char,glyph,in_published_domain_E101_E104,verdict
+factory-13.ttf,0,3,4,57601,U+E101,frame,yes,allowed licensed/required code
+factory-13.ttf,0,3,4,57602,U+E102,stairs,yes,allowed licensed/required code
+factory-13.ttf,0,3,4,57603,U+E103,signA,yes,allowed licensed/required code
+factory-13.ttf,0,3,4,57604,U+E104,signB,yes,allowed licensed/required code
+factory-13.ttf,0,3,4,57605,U+E105,shopSharedFrame,NO,unlicensed old frame alias (U+E105) - forbidden on the shipped order
+factory-13.ttf,3,1,4,57601,U+E101,frame,yes,allowed licensed/required code
+factory-13.ttf,3,1,4,57602,U+E102,stairs,yes,allowed licensed/required code
+factory-13.ttf,3,1,4,57603,U+E103,signA,yes,allowed licensed/required code
+factory-13.ttf,3,1,4,57604,U+E104,signB,yes,allowed licensed/required code
+factory-13.ttf,3,1,4,57605,U+E105,shopSharedFrame,NO,unlicensed old frame alias (U+E105) - forbidden on the shipped order
+machine-41.ttf,0,3,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-41.ttf,0,3,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-41.ttf,0,3,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-41.ttf,3,1,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-41.ttf,3,1,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-41.ttf,3,1,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-46.ttf,0,3,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-46.ttf,0,3,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-46.ttf,0,3,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-46.ttf,3,1,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-46.ttf,3,1,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-46.ttf,3,1,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-51.ttf,0,3,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-51.ttf,0,3,4,57602,U+E102,stairs,yes,allowed licensed/required code
+machine-51.ttf,0,3,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-51.ttf,0,3,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-51.ttf,3,1,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-51.ttf,3,1,4,57602,U+E102,stairs,yes,allowed licensed/required code
+machine-51.ttf,3,1,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-51.ttf,3,1,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-54.ttf,0,3,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-54.ttf,0,3,4,57602,U+E102,stairs,yes,allowed licensed/required code
+machine-54.ttf,0,3,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-54.ttf,0,3,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-54.ttf,3,1,4,57601,U+E101,frame,yes,allowed licensed/required code
+machine-54.ttf,3,1,4,57602,U+E102,stairs,yes,allowed licensed/required code
+machine-54.ttf,3,1,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-54.ttf,3,1,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-61.ttf,0,3,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-61.ttf,0,3,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-61.ttf,3,1,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-61.ttf,3,1,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-66.ttf,0,3,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-66.ttf,0,3,4,57604,U+E104,signB,yes,allowed licensed/required code
+machine-66.ttf,3,1,4,57603,U+E103,signA,yes,allowed licensed/required code
+machine-66.ttf,3,1,4,57604,U+E104,signB,yes,allowed licensed/required code

@@ -1,0 +1,45 @@
+{
+  "original": {
+    "factory-13.ttf": {
+      "path": "/workspace/data/subset-native-inputs/factory-13.ttf",
+      "sha256": "7e167e9b1dc74fd929c530daf443ef2aafcfbc0d3b7a47028571d5b7ba35158e",
+      "bytes": 1636
+    },
+    "工卡.md": {
+      "path": "/workspace/data/subset-native-inputs/工卡.md",
+      "sha256": "1872cb849264dac34fe81c85c8d0c7d6bc854cab46b01fd5fcbc6b678c14d83d",
+      "bytes": 1460
+    }
+  },
+  "adopted": {
+    "id": "A-common-edit",
+    "path": "/workspace/work/out/fonts/factory13-order-common-edit-E101-E103-E104.ttf",
+    "sha256": "7e7e50d4436d86030daa7b9a603ebd25a9edbbbd3890138f8279a9448d6a6c10",
+    "bytes": 1312,
+    "codes": {
+      "U+E101": "frame",
+      "U+E103": "signA",
+      "U+E104": "signB"
+    },
+    "slots": 5,
+    "choice": "preserve common component edit for U+E103/U+E104 plus licensed U+E101",
+    "dropped_codes": [
+      "U+E102 (stairs ladder, needs a 6th slot with faithful print+gvar)",
+      "U+E105 (unlicensed alias to shopSharedFrame, removed from all cmap tables)"
+    ]
+  },
+  "alternative": {
+    "id": "B-more-codes-baked",
+    "path": "/workspace/work/out/fonts/factory13-order-more-codes-E101-E102-E103-E104-baked.ttf",
+    "sha256": "b424999740960969f176c12c84237d9feffea4fc5ef8275d46dbd8bf76c08f56",
+    "bytes": 1788,
+    "codes": {
+      "U+E101": "frame",
+      "U+E102": "stairs",
+      "U+E103": "signA",
+      "U+E104": "signB"
+    },
+    "slots": 5,
+    "choice": "carry all four licensed codes; sign frames baked -> no live shared edit"
+  }
+}

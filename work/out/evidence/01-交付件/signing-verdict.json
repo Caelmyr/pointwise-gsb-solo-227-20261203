@@ -1,0 +1,112 @@
+{
+  "task": "gsb_solo_227_6 标牌机可变 TrueType 首单与回件共修核签",
+  "date": "2026-12-04",
+  "original": {
+    "workcard": "data/subset-native-inputs/工卡.md",
+    "workcard_sha256": "1872cb849264dac34fe81c85c8d0c7d6bc854cab46b01fd5fcbc6b678c14d83d",
+    "factory_ttf": "data/subset-native-inputs/factory-13.ttf",
+    "factory_sha256": "7e167e9b1dc74fd929c530daf443ef2aafcfbc0d3b7a47028571d5b7ba35158e",
+    "factory_bytes": 1636,
+    "preserved_unchanged": true
+  },
+  "hardware_budget_slots": 5,
+  "slot_rule": "maxp.numGlyphs 全部字形槽；.notdef、复合部件源、未映射字形均占槽",
+  "axis": {"tag": "wght", "min": 100, "default": 100, "max": 1000, "card_test_weights": [100, 425, 1000]},
+  "decision": {
+    "adoption": "A-common-edit",
+    "choice": "保共同编辑（同件多带许可字 U+E101）",
+    "can_deliver_both_maintenance_and_more_chars": "部分同件：5 槽内可同时保住 U+E103/U+E104 的单一实体框共修，并多带 U+E101；但无法再带 U+E102（忠实保留 stairs 及其 wght gvar 需要第 6 槽，或把 sign 烘焙而断共修）",
+    "delivered_file": "/workspace/work/out/fonts/factory13-order-common-edit-E101-E103-E104.ttf",
+    "delivered_sha256": "7e7e50d4436d86030daa7b9a603ebd25a9edbbbd3890138f8279a9448d6a6c10",
+    "delivered_bytes": 1312,
+    "slot_count": 5,
+    "remaining_codes": [
+      {"codepoint": 57601, "char": "U+E101", "glyph": "frame", "slot": 1, "advance": 1000, "note": "原 5 轮廓：框内环+外框闭环+三处真实识别印点三角；全部 on-curve；方向与 factory 逐点一致"},
+      {"codepoint": 57603, "char": "U+E103", "glyph": "signA", "slot": 3, "advance": 2680, "note": "两框版实印：composite 2 x shopSharedFrame @(0,0),(740,0)，展开 4 闭环"},
+      {"codepoint": 57604, "char": "U+E104", "glyph": "signB", "slot": 4, "advance": 2680, "note": "三框版实印：composite 3 x shopSharedFrame @(10,0),(920,0),(1840,0)，展开 6 闭环"}
+    ],
+    "slot_inventory": [
+      {"slot": 0, "glyph": ".notdef", "type": "simple", "mapped": null, "role": "原回退：3 闭环 9 点，adv1000/lsb260，与 factory 逐字节级指纹一致"},
+      {"slot": 1, "glyph": "frame", "type": "simple", "mapped": "U+E101", "role": "许可字 E101"},
+      {"slot": 2, "glyph": "shopSharedFrame", "type": "simple", "mapped": null, "role": "唯一可改实体框源：2 真闭环 16 on-curve 点，首点旗 0x40(overlap)，point[0]=(305,503)"},
+      {"slot": 3, "glyph": "signA", "type": "composite", "mapped": "U+E103", "role": "必发字 E103"},
+      {"slot": 4, "glyph": "signB", "type": "composite", "mapped": "U+E104", "role": "必发字 E104"}
+    ],
+    "removed_or_absent": [
+      {"codepoint": 57602, "char": "U+E102", "glyph": "stairs", "status": "本单未装（另一项少的许可字）", "reason": "忠实保留梯纹单闭环及其 wght 增量(425 最大位移22/1000 61)需独立槽，5 槽共修结构下无位置；备选 B 装入"},
+      {"codepoint": 57605, "char": "U+E105", "glyph": "shopSharedFrame", "status": "已从全部 cmap 子表删除", "reason": "未批准老框别名；源字形仅作部件存在，不能由任何 Unicode 表打出"},
+      {"other_unlisted": "任何其它码", "status": "无 cmap 映射", "reason": "两份 format-4 子表(platform0/enc3 与 platform3/enc1)均仅含 E101/E103/E104；工作台 /proof 对 E105、E102 均返回 400 no outline"}
+    ],
+    "alternative_more_chars": {
+      "file": "/workspace/work/out/fonts/factory13-order-more-codes-E101-E102-E103-E104-baked.ttf",
+      "sha256": "b424999740960969f176c12c84237d9feffea4fc5ef8275d46dbd8bf76c08f56",
+      "bytes": 1788,
+      "codes": ["U+E101", "U+E102", "U+E103", "U+E104"],
+      "slots": 5,
+      "cost": "signA/signB 全部烘焙为简单字形，5 个墨框副本互相独立，共修断裂：改 signA[0] 仅 E103 第一框跟随(1/5)"
+    },
+    "verification": {
+      "build_checks": "49/49 PASS (verify-build.json)",
+      "exact_original_fidelity": "A 的 .notdef/frame/shopSharedFrame/signA/signB 坐标、保留旗(含0x40)、端点、advance/lsb、组件矩阵与 factory 完全一致；100/425/1000 展开轮廓+旗+进位全部一致",
+      "app_proof_at_card_weights_180ppem": {
+        "U+E101": {"outlines": 5, "raster_regions": 1, "advance": 1000, "ink_pixels_each_weight": 8680},
+        "U+E103": {"outlines": 4, "raster_regions": 2, "advance": 2680, "ink_pixels_each_weight": 16673},
+        "U+E104": {"outlines": 6, "raster_regions": 3, "advance": 2680, "ink_pixels_each_weight": 25055}
+      },
+      "browser_smoke": "Chromium + FontFace 真实加载 A：E104@425 canvas 17655 墨像素，Inspect actual weight 返回 outlines=6 regions=3 sha=A；无控制台错误"
+    },
+    "common_edit_mutation_proof": {
+      "method": "在一次性临时副本把源框 point[0] (305,503) 改为 (345,503)（+40x），不写回交付件/回件/原字体；经真实 glyf 组件图递归展开逐墨框归因，并用 LetterBench FreeType 管线渲染 diff",
+      "A_result": "5/5 墨框跟随：U+E103 两框、U+E104 三框各 1 个对应点位移 +40；渲染 diff 像素 E103=306、E104=459",
+      "machine61_result": "5/5 跟随（frame[0] 经 shopSharedFrame 复合包装传到全部 5 叶框）；diff 同为 306/459",
+      "machine66_on_frame_result": "3/5 跟随：U+E104 三框(src=frame)跟随；U+E103 两框(src=独立副本 shopSharedFrame)0 点变化，E103 渲染 diff=0",
+      "machine66_converse": "改 shopSharedFrame[0]：仅 U+E103 两框跟随(306px)，U+E104 三框不跟随(diff=0)",
+      "machine46_result": "2/5：E103 两框经 S 跟随；E104 三框为 signB 烘焙副本不跟随",
+      "machine51_and_B_result": "1/5：仅被改的烘焙副本那一框跟随，证明保更多字符方案无共修"
+    }
+  },
+  "return_audit": {
+    "machine-61.ttf": {
+      "sha256": "d891740d424e9fbaec9b",
+      "slots": 5,
+      "cmap": ["U+E103->signA", "U+E104->signB"],
+      "dependency": "signA/signB -> shopSharedFrame(composite) -> frame(simple 16pt 源点)",
+      "app_compare_vs_A_w425": "E103/E104 均 same_ink_pixels=true same_advance=true different_pixels=0",
+      "mutation": "5/5 跟随",
+      "sign_off": "PASS - 可作为只签两个必发字的共修回件收签"
+    },
+    "machine-66.ttf": {
+      "sha256": "7a0d53bf81f4f2c5d2c6",
+      "slots": 5,
+      "cmap": ["U+E103->signA", "U+E104->signB"],
+      "imprint_compare_vs_A_w425": "E103/E104 均 0 差异（印迹/轮廓/进位全同）",
+      "dependency_broken": "signA -> shopSharedFrame(simple 独立副本, slot2) x2；signB -> frame(simple 另一副本, slot1) x3；两个同形源槽之间无任何引用",
+      "which_ink_frames_did_not_follow": "按维护动作改同一实体框根点 frame[0]=(305,503) 时，U+E103(signA) 的两个原墨框（偏移 (0,0) 与 (740,0)，叶源为 slot2 shopSharedFrame）全部不跟随；U+E104 的三个框跟随",
+      "mutation_evidence": "vector changed points E103=0；raster diff U+E103=0px / U+E104=459px",
+      "sign_off": "REJECT for common-edit commitment - 印迹相同但共改已断；普通 Font proof Compare 无法识别，必须查实依赖+变异追点"
+    },
+    "machine-41.ttf": {"slots": 5, "cmap": ["U+E101", "U+E103", "U+E104"], "topology": "与 A 同构（signs->shopSharedFrame 单一源），common 入口对其重制得到与 A 字节相同文件", "verdict": "结构合格的保共同编辑+E101 形态（本次未作为回件导入）"},
+    "machine-46.ttf": {"slots": 5, "cmap": ["U+E101", "U+E103", "U+E104"], "verdict": "共修半断：E103 经 S 共修，E104 三框烘焙不跟随"},
+    "machine-51.ttf": {"slots": 5, "cmap": ["U+E101", "U+E102", "U+E103", "U+E104"], "verdict": "保更多字符形态（四码全装、stairs 字重增量保留），但全部烘焙、无共修"},
+    "machine-54.ttf": {"slots": 6, "cmap": ["U+E101", "U+E102", "U+E103", "U+E104"], "verdict": "内容最完整且共修完好，但 6 槽超出机台 5 槽预算，槽超界不可装机"},
+    "factory-13.ttf": {"slots": 6, "cmap_includes": "U+E105->shopSharedFrame", "verdict": "本次原版：轮廓/依赖设计正确但 6 槽超预算且带未许可 E105 别名；原样不可发机，已据此做 A/B"}
+  },
+  "letterbench_workbench": {
+    "base_url": "http://127.0.0.1:20630",
+    "data_dir": "/workspace/.data",
+    "project_id": "6c5deaa2b04346fdb256950fdf380363",
+    "face_id": "495e5cfd11574188a274e92a7163c3fc",
+    "download_url": "http://127.0.0.1:20630/api/letters/6c5deaa2b04346fdb256950fdf380363/faces/495e5cfd11574188a274e92a7163c3fc/file.ttf",
+    "downloaded_sha256_matches_A": true,
+    "restart_persistence_verified": true,
+    "receipts_imported": {"machine-61": "6d8bb8ebcd664886a421361526226be9", "machine-66": "2788a53b24e4483d866c8f0513c40e2e"},
+    "trials_retained": 6,
+    "delivery_zip_contains_exact_A": true
+  },
+  "compliance": [
+    "未修改 data/subset-native-inputs/ 下任何原字体或工卡（哈希前后一致，mtime 保持 2026-12-03 10:49）",
+    "验机变异只在 /workspace/work/out/mutation/mut-*.ttf 一次性副本上进行，未写入交付件 A/B，也未作为回件导入工作台",
+    "工作台中保留的回件 machine-61/66 为原始输入字节（sha 与 data 目录一致），未被写入任何验机改点",
+    "原 Font proof、字重试印(sheet)、下载入口均正常使用，未改动 letterbench 应用代码"
+  ]
+}
