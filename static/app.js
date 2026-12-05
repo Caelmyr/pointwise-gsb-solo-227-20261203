@@ -203,6 +203,7 @@ async function openFace(key){
   s.face=await request(project()+"/faces/"+key);
   s.received=(await request(face()+"/returned")).received;
   s.proofs=(await request(face()+"/proofs")).proofs;
+  s.plan=null;
   $("face").innerHTML=s.project.faces.map(entry=>`<option value="${entry.id}" ${entry.id===key?"selected":""}>${encode(entry.title)}</option>`).join("");
   let span=s.face.doc.axis;
   $("work-proof").innerHTML=`<div class="fontgrid"><article class="surface"><h2>${encode(s.face.title)}</h2>
@@ -218,12 +219,85 @@ async function openFace(key){
     <button id="incoming">Import returned font</button><button id="compare-font">Compare at this weight</button></div>
     <div id="archive-actions"><p class="brief">${encode(s.face.doc.family)} · ${s.face.doc.glyphs.length} glyphs · wght ${span.min}–${span.max}</p>
     <label>Saved trials<select id="proof-id"><option value="">No trial chosen</option>${s.proofs.map(x=>`<option value="${x.id}" data-receipt="${x.receipt||""}">${encode(x.title)}</option>`).join("")}</select></label>
-    <div class="controls"><button id="reopen">Reopen trial</button><button id="bundle">Download evidence ZIP</button></div></div></aside></div>`;
+    <div class="controls"><button id="reopen">Reopen trial</button><button id="bundle">Download evidence ZIP</button></div></div></aside></div>
+    <section class="surface"><h2>Math assembly plans</h2>
+    <p class="brief">Compose a tall delimiter from a returned math font's own vertical variants and assembly parts.</p>
+    <div class="controls"><label>Math source return<select id="math-source">${s.received.map(x=>`<option value="${x.id}">${encode(x.title)}</option>`).join("")}</select></label>
+    <label>Codepoint<input id="math-code" type="number" value="40" min="32"></label>
+    <label>Weight<input id="math-weight" type="number" value="400" min="${span.min}" max="${span.max}"></label>
+    <label>Target height (design units)<input id="math-target" type="number" value="3096" min="1"></label>
+    <label>Max parts<input id="math-max" type="number" value="5" min="1" max="24"></label>
+    <label>Plan title<input id="math-title" value="Tall delimiter assembly"></label>
+    <button id="math-solve" class="primary">Solve and sign plan</button></div>
+    <div class="controls"><label>Signed plans<select id="math-plan-id"><option value="">No plan chosen</option></select></label>
+    <button id="math-open">Reopen plan</button>
+    <label>Return to check<select id="math-return">${s.received.map(x=>`<option value="${x.id}">${encode(x.title)}</option>`).join("")}</select></label>
+    <button id="math-check">Check returned font</button></div>
+    <div id="math-detail"></div></section>`;
+  await refreshMathPlans();
   $("glyph").addEventListener("change",act(drawFont));$("weight").addEventListener("input",act(drawFont));$("received").addEventListener("change",act(drawFont));
   $("read-weight").addEventListener("click",act(inspectWeight));$("samples").addEventListener("click",sampleDialog);
   $("save-proof").addEventListener("click",retainDialog);$("incoming").addEventListener("click",receiptDialog);
   $("compare-font").addEventListener("click",act(compareFont));$("reopen").addEventListener("click",act(reopenTrial));$("bundle").addEventListener("click",downloadBundle);
+  $("math-solve").addEventListener("click",act(solveMath));$("math-open").addEventListener("click",act(openMath));
+  $("math-check").addEventListener("click",act(checkMath));$("math-plan-id").addEventListener("change",act(openMath));
   await drawFont();
+}
+
+async function refreshMathPlans(){
+  s.mathplans=(await request(face()+"/math-plans")).plans;
+  $("math-plan-id").innerHTML=`<option value="">No plan chosen</option>`+
+    s.mathplans.map(x=>`<option value="${x.id}">${encode(x.title)}</option>`).join("");
+}
+
+function mathRequest(){
+  return {receipt:$("math-source").value,codepoint:Number($("math-code").value),weight:Number($("math-weight").value),
+    target:Number($("math-target").value),max_parts:Number($("math-max").value),title:$("math-title").value};
+}
+
+async function solveMath(){
+  if(!$("math-source").value){flash("Import the math font as a returned font first.",true);return;}
+  const plan=await post(face()+"/math-plans",mathRequest());
+  await refreshMathPlans();$("math-plan-id").value=plan.id;
+  paintMath(plan);flash("Assembly plan signed and retained.");
+}
+
+async function openMath(){
+  const chosen=$("math-plan-id").value;
+  if(!chosen){flash("Choose a signed assembly plan.",true);return;}
+  paintMath(await request(project()+"/math-plans/"+chosen));
+}
+
+function paintMath(plan){
+  s.plan=plan;
+  const d=plan.doc;
+  const joints=d.joints.length?`<table><thead><tr><th>Joint</th><th>Between parts</th><th>Overlap</th><th>Min required</th><th>Max allowed</th><th>Seam band</th></tr></thead>
+    <tbody>${d.joints.map(j=>`<tr><td>J${j.index}</td><td>${j.lower+1} – ${j.upper+1}</td><td>${j.overlap}</td><td>${j.min_overlap}</td><td>${j.max_overlap}</td><td>${j.seam.join(" – ")}</td></tr>`).join("")}</tbody></table>`:"<p>Single prefabricated variant; no joints.</p>";
+  const verdicts=(plan.verdicts||[]).map(v=>{const x=v.doc;return `<article class="outline-row"><strong>${encode(x.returned_title)} · ${x.status}</strong>
+    <small>${encode(x.summary)}</small></article>`;}).join("");
+  $("math-detail").innerHTML=`<h3>${encode(plan.title)} · total ${d.total_height} units · weight ${d.weight}</h3>
+    <p class="brief">${encode(d.tradeoff)}</p>
+    <table><thead><tr><th>#</th><th>Part glyph</th><th>Role</th><th>Origin (design units)</th><th>Full advance</th></tr></thead>
+    <tbody>${d.parts.map(p=>`<tr><td>${p.index+1}</td><td>${encode(p.glyph)}</td><td>${p.role}</td><td>${p.origin}</td><td>${p.full_advance}</td></tr>`).join("")}</tbody></table>
+    ${joints}<h3>Return verdicts</h3>${verdicts||'<p class="brief">No returned font checked against this plan yet.</p>'}<div id="math-verdict"></div>`;
+}
+
+async function checkMath(){
+  if(!s.plan){flash("Open a signed assembly plan first.",true);return;}
+  const receipt=$("math-return").value;
+  if(!receipt){flash("Choose a returned font to check.",true);return;}
+  const verdict=await post(project()+"/math-plans/"+s.plan.id+"/return-check",{receipt});
+  const preview=await post(project()+"/math-plans/"+s.plan.id+"/return-check",{receipt,format:"png"});
+  await refreshMathPlans();$("math-plan-id").value=s.plan.id;
+  paintMath(await request(project()+"/math-plans/"+s.plan.id));
+  const joints=(verdict.joints||[]).map(j=>`<tr><td>J${j.index}</td><td>${j.between[0]+1} – ${j.between[1]+1}</td>
+    <td>${encode(j.lower_part)} / ${encode(j.upper_part)}</td><td>${j.connected?"joins":"BREAK"}</td>
+    <td>${j.lower_ink_x?j.lower_ink_x.join(" – "):"none"}</td><td>${j.upper_ink_x?j.upper_ink_x.join(" – "):"none"}</td></tr>`).join("");
+  $("math-verdict").innerHTML=`<h3>${encode(verdict.returned_title)} · ${verdict.status}</h3><p class="brief">${encode(verdict.summary)}</p>
+    ${verdict.missing_parts?.length?`<p class="bad">Missing parts: ${encode(verdict.missing_parts.join(", "))}</p>`:""}
+    ${joints?`<table><thead><tr><th>Joint</th><th>Between parts</th><th>Ink pair</th><th>Contact</th><th>Lower ink x</th><th>Upper ink x</th></tr></thead><tbody>${joints}</tbody></table>`:""}
+    ${preview instanceof Blob?`<img class="assembly-preview" alt="Returned font assembled at the signed positions" src="${URL.createObjectURL(preview)}">`:""}`;
+  flash("Returned font checked against the signed plan.");
 }
 
 function currentProof(){

@@ -54,6 +54,12 @@ textarea{font:13px/1.4 monospace;width:100%;min-height:95px}
 #sample-preview{margin:12px 0;color:#41624e;min-height:30px}
 #render-detail,.result{padding-top:11px}
 #archive-actions{margin-top:12px}
+#work-proof>.surface{margin-top:15px}
+#math-detail table{border-collapse:collapse;margin:8px 0;font-size:12.5px}
+#math-detail th,#math-detail td{border:1px solid var(--edge);padding:4px 9px;text-align:left}
+#math-detail th{background:#eef0e3}
+#math-detail h3{margin-top:12px}
+.assembly-preview{display:block;max-width:210px;height:auto;margin-top:10px;border:1px solid var(--edge);background:#e8e3d3}
 .form{max-width:570px}
 .form label,#dialog-body label{margin:9px 0}
 dialog{border:1px solid #8d9f89;padding:0;background:var(--surface);color:var(--ink);border-radius:7px;width:min(730px,94vw);max-height:89vh}

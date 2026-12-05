@@ -6,7 +6,7 @@ from pathlib import Path
 
 from flask import Flask,Response,jsonify,request,send_file
 
-from . import bulk,calibration,demo,editions,exchange,family_report,fontio,markpage,mastersheet,optics,outlines,perimeter,proof_queue,proofs,receipt_page,restore,rulersheet,specimen,svgproof
+from . import bulk,calibration,demo,editions,exchange,family_report,fontio,markpage,mathassembly,mastersheet,optics,outlines,perimeter,proof_queue,proofs,receipt_page,restore,rulersheet,specimen,svgproof
 from .imaging import MAX_FILE,frame_preview,patch_diagnostic,png
 from .store import Conflict,Missing,Workbench
 from .template import canonical
@@ -63,6 +63,7 @@ def create_app(path=None):
         markpage.install(conn)
         specimen.install(conn)
         proof_queue.install(conn)
+        mathassembly.install(conn)
 
     @app.errorhandler(InputError)
     def error(exc):
@@ -503,6 +504,26 @@ def create_app(path=None):
         if args.get("format")=="csv":
             return send(proof_queue.result_csv(report),"text/csv","comparison-proof-targets.csv")
         return report
+
+    @app.get(FACE+"/math-plans")
+    def list_math_plans(project,key):
+        return mathassembly.list_plans(storage,project,key)
+
+    @app.post(FACE+"/math-plans")
+    def sign_math_plan(project,key):
+        return mathassembly.create(storage,project,key,body()),201
+
+    @app.get(PROJECT+"/math-plans/<key>")
+    def open_math_plan(project,key):
+        return mathassembly.load(storage,project,key)
+
+    @app.post(PROJECT+"/math-plans/<key>/return-check")
+    def check_math_return(project,key):
+        verdict=mathassembly.check_return(storage,project,key,body())
+        preview=verdict.pop("_preview",None)
+        if preview is not None:
+            return send(proofs.as_png(preview),"image/png","assembly-return-check.png")
+        return verdict
 
     @app.get(FACE+"/proofs")
     def ordinary_proofs(project,key):
